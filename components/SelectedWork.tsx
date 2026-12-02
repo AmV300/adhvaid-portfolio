@@ -28,8 +28,8 @@ export function SelectedWork({ projects }: SelectedWorkProps) {
             <p className="work-kicker">Selected work</p>
             <h2 id="selected-work-title">It starts with noticing.</h2>
             <p>
-              I turn observation into brand ideas and stories—through strategy,
-              writing, film and photography.
+              I explore what people care about and turn those insights into
+              brand positioning and campaign ideas.
             </p>
           </div>
         </header>

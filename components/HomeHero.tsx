@@ -22,7 +22,7 @@ export function HomeOpeningSequence() {
       </header>
       <div className="cinema-title">
         <h1 id="home-name">Adhvaid <span>MV.</span></h1>
-        <p className="cinema-eyebrow">Creative strategy &amp; visual storytelling</p>
+        <p className="cinema-eyebrow">Brand strategy &amp; marketing</p>
       </div>
       <div className="cinema-bottom">
         <a href="#investigations" className="cinema-work-link">

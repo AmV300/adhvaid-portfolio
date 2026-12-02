@@ -17,13 +17,13 @@ export function AboutContact() {
         <div className="about-contact-intro">
           <div className="about-contact-heading">
             <p className="about-contact-label">About</p>
-            <h2 id="about-title">A little about how I see things.</h2>
+            <h2 id="about-title">Understanding people. Shaping brands.</h2>
           </div>
 
           <p className="about-contact-copy">
-            I’m drawn to the moment when a small observation starts to reveal
-            something larger. Strategy helps me find its shape; writing and
-            film help me turn it into something people can feel.
+            I’m Adhvaid, a master’s graduate in Marketing &amp; Brand Management.
+            My independent projects explore consumer insight, positioning and campaign strategy.
+            I’m seeking junior brand or marketing strategy roles, with Bengaluru my first preference. I’m open to relocating and to remote or hybrid work.
           </p>
         </div>
 

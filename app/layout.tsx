@@ -22,33 +22,34 @@ const siteUrl = productionHost
   ? `https://${productionHost}`
   : "http://localhost:3000";
 
+const portfolioTitle = "Adhvaid MV — Brand Strategy & Marketing";
+const portfolioDescription =
+  "Adhvaid MV’s portfolio exploring consumer insight, brand positioning and campaign strategy through independent concept projects.";
+
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Adhvaid MV — Creative Strategy & Content",
+    default: portfolioTitle,
     template: "%s — Adhvaid MV",
   },
-  description:
-    "A multidisciplinary portfolio exploring brand strategy, writing, film, photography and visual storytelling by Adhvaid MV.",
+  description: portfolioDescription,
   openGraph: {
     type: "website",
-    title: "Adhvaid MV — Creative Strategy & Content",
-    description:
-      "Questions explored through strategy, stories, images and experiences.",
+    title: portfolioTitle,
+    description: portfolioDescription,
     images: [
       {
         url: "/og.png",
         width: 1200,
         height: 630,
-        alt: "Adhvaid MV — Every person carries a different world.",
+        alt: "Adhvaid MV portfolio",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Adhvaid MV — Creative Strategy & Content",
-    description:
-      "Questions explored through strategy, stories, images and experiences.",
+    title: portfolioTitle,
+    description: portfolioDescription,
     images: ["/og.png"],
   },
 };
