@@ -133,10 +133,10 @@ export default function AldiCaseStudy() {
           </h2>
 
           <p className="mt-10 max-w-2xl text-xl leading-[1.5] text-[#2E2E2B] md:mt-12 md:text-2xl">
-            Aldi has built strong trust around affordability. But price alone
-            is increasingly difficult to own as an emotional position. The
-            opportunity was not to change what Aldi offers, but to explore
-            what those savings represent in people&apos;s lives.
+            Aldi publicly leads with low prices and savings. Kantar reports that
+            shoppers feeling the most financial pressure are trading down.
+            I treated the link between saving and care as a hypothesis: could
+            Aldi keep clear price proof while recognising what that value enables?
           </p>
 
           <div className="mx-auto mt-16 grid max-w-5xl gap-10 border-y border-[#111111]/15 py-10 text-center md:mt-24 md:grid-cols-[0.65fr_1.35fr] md:items-center md:gap-16 md:text-left">
@@ -145,12 +145,12 @@ export default function AldiCaseStudy() {
                 78%
               </p>
               <p className="mt-4 max-w-xs text-sm leading-relaxed text-[#6B6B6B]">
-                of financially pressured shoppers are buying cheaper
-                groceries.
+                of shoppers feeling most financially pressured said they were
+                actively buying cheaper groceries.
               </p>
-              <p className="mt-3 text-xs uppercase tracking-[0.12em] text-[#8A8A84]">
-                Source: Kantar, 2024
-              </p>
+              <a className="mt-3 text-xs uppercase tracking-[0.12em] text-[#8A8A84] underline underline-offset-4" href="https://www.kantar.com/uki/inspiration/fmcg/2024-wp-easter-sales-spring-early" target="_blank" rel="noopener noreferrer">
+                Kantar Worldpanel LinkQ, January 2024 ↗
+              </a>
             </div>
 
             <div className="grid gap-8 text-left sm:grid-cols-[1fr_auto_1fr] sm:items-center">
@@ -200,6 +200,7 @@ export default function AldiCaseStudy() {
             </p>
 
             <div className="max-w-5xl">
+              <p className="mb-5 text-xs uppercase tracking-[0.14em] text-[#6B6B6B]">Working hypothesis, not a research finding</p>
               <p className="font-display text-4xl font-medium leading-[1.02] tracking-[-0.055em] md:text-6xl">
                 People don&apos;t budget because they want to.
               </p>
@@ -223,7 +224,7 @@ export default function AldiCaseStudy() {
 
               <div>
                 <p className="font-display max-w-3xl text-3xl font-medium leading-tight tracking-[-0.045em] md:text-4xl">
-                  Every saving protects something beyond the shop.
+                  A saving might protect something beyond the shop.
                 </p>
 
                 <div className="mt-9 grid gap-x-8 gap-y-0 sm:grid-cols-2">
@@ -244,12 +245,23 @@ export default function AldiCaseStudy() {
                 </div>
 
                 <p className="mt-9 max-w-2xl text-lg leading-relaxed text-[#5F5F5A]">
-                  Comparing prices, planning meals and sticking to a list can be
-                  acts of discipline and responsibility. Customers do not need
-                  sympathy; they need their effort to be recognised.
+                  Comparing prices and planning meals may reflect care and
+                  responsibility. These are possible motivations, not observed
+                  customer stories. The campaign should recognise effort without
+                  presuming why anyone saves.
                 </p>
               </div>
             </div>
+          </div>
+        </section>
+
+        <section className="case-study-anchor border-y border-[#111111]/15 py-10 md:py-14" aria-labelledby="aldi-evidence-title">
+          <p className="text-xs uppercase tracking-[0.18em] text-[#6B6B6B]">Evidence to decision</p>
+          <h2 id="aldi-evidence-title" className="font-display mt-5 max-w-3xl text-3xl font-medium tracking-[-0.05em] md:text-5xl">Keep the price proof. Add meaning around it.</h2>
+          <div className="mt-10 grid gap-8 md:grid-cols-3">
+            <div><h3 className="text-xs uppercase tracking-[0.14em] text-[#6B6B6B]">What is documented</h3><p className="mt-4 leading-relaxed">Kantar found 78% of shoppers in its most pressured group were actively buying cheaper groceries. Aldi&apos;s own communication emphasises savings and price comparisons.</p><div className="mt-4 flex flex-wrap gap-4 text-sm underline underline-offset-4"><a href="https://www.kantar.com/uki/inspiration/fmcg/2024-wp-easter-sales-spring-early" target="_blank" rel="noopener noreferrer">Kantar survey ↗</a><a href="https://www.aldi.co.uk/save" target="_blank" rel="noopener noreferrer">Aldi savings ↗</a></div></div>
+            <div><h3 className="text-xs uppercase tracking-[0.14em] text-[#6B6B6B]">What I inferred</h3><p className="mt-4 leading-relaxed">Saving may serve goals beyond the basket. The survey does not establish that shoppers see budgeting as care; that is the proposition to investigate with customers.</p></div>
+            <div><h3 className="text-xs uppercase tracking-[0.14em] text-[#6B6B6B]">What I chose</h3><p className="mt-4 leading-relaxed">Keep the real saving visible at checkout. Add a respectful line about possibility, and let any personal goal be chosen privately by the customer. Price stays useful; the message adds recognition.</p></div>
           </div>
         </section>
 
@@ -287,7 +299,8 @@ export default function AldiCaseStudy() {
                   At checkout, the concept adds one line beneath the existing
                   savings total. It repeats the exact amount saved and frames
                   it as money kept—recognising the decision without inventing a
-                  personal goal.
+                  personal goal. The £8.40 shown here is illustrative, not a
+                  measured customer saving.
                 </p>
               </div>
 
@@ -362,6 +375,8 @@ export default function AldiCaseStudy() {
                   The app helps customers recognise progress over time and
                   privately connect it to a goal they choose. No badges,
                   streaks or competition—this is reflection, not gamification.
+                  The amounts in the mockup are illustrative; a real version
+                  would need a defined, verifiable savings calculation.
                 </p>
               </div>
             </section>
@@ -587,8 +602,10 @@ export default function AldiCaseStudy() {
                 What I would test
               </h3>
               <p className="mt-4 leading-relaxed">
-                Customer response, emotional resonance, preferred
-                personalisation and which touchpoints create genuine value.
+                Interview shoppers about what saving means to them. Then A/B
+                test the care-led line against a price-only receipt with the
+                same verified saving. Measure comprehension, relevance and
+                trust before piloting any private goal-setting in the app.
               </p>
             </div>
           </div>

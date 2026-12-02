@@ -137,23 +137,35 @@ export function ThorntonsExperience() {
           <div className="thorntons-strategy-steps">
             <article>
               <span>01 / Recognition</span>
-              <h2>A familiar name had lost its premium edge.</h2>
+              <h2>What the brand already owns.</h2>
               <p>
-                The original project identified a brand caught between mass accessibility and premium perception.
+                Thorntons traces its story to 1911 and already presents craftsmanship and gifting as part of its identity.
               </p>
             </article>
             <article>
               <span>02 / Competitive shift</span>
-              <h2>Premium chocolate had moved on.</h2>
+              <h2>Craft is easier to choose when it is tangible.</h2>
               <p>
-                Distinctive packaging, product stories and experience made craft easier to see - while Thorntons remained familiar.
+                A category example, Hotel Chocolat, invites customers to taste and experience cacao. That makes the making process visible before purchase.
               </p>
             </article>
             <article>
               <span>03 / The tension</span>
-              <h2>Known by many.<br />Desired by fewer.</h2>
-              <p>Heritage remained. Its expression no longer carried the same desire.</p>
+              <h2>The opportunity is in the expression.</h2>
+              <p>My hypothesis: make existing craft more tangible across identity, packaging and participation. Consumer preference would need testing.</p>
             </article>
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-[#EDE5DD] px-6 py-16 text-[#2E1C19] md:px-12 md:py-20" aria-labelledby="thorntons-evidence-title">
+        <div className="mx-auto max-w-6xl">
+          <p className="text-xs uppercase tracking-[0.18em]">Evidence to decision</p>
+          <h2 id="thorntons-evidence-title" className="mt-4 max-w-3xl text-3xl leading-tight md:text-5xl">Build on what Thorntons already has.</h2>
+          <div className="mt-10 grid gap-8 border-t border-[#2E1C19]/25 pt-8 md:grid-cols-3">
+            <div><p className="text-xs uppercase tracking-[0.14em]">01 / Brand evidence</p><p className="mt-3 leading-relaxed">Thorntons dates to 1911. Ferrero describes its chocolate making and personalised gifting as part of the brand today.</p><a className="mt-3 inline-block underline underline-offset-4" href="https://www.ferrero.com/uk/en/our-brands/thorntons" target="_blank" rel="noopener noreferrer">Ferrero brand history ↗</a></div>
+            <div><p className="text-xs uppercase tracking-[0.14em]">02 / Category signal</p><p className="mt-3 leading-relaxed">Hotel Chocolat uses in-store cacao tastings to let customers experience the ingredient and process.</p><a className="mt-3 inline-block underline underline-offset-4" href="https://www.hotelchocolat.com/uk/i/in-store-events.html" target="_blank" rel="noopener noreferrer">Hotel Chocolat events ↗</a></div>
+            <div><p className="text-xs uppercase tracking-[0.14em]">03 / My decision</p><p className="mt-3 leading-relaxed">Keep the recognisable signature. Use a cocoa mark across physical surfaces, a clear product family and a participatory atelier to make craft easier to see.</p><p className="mt-3 text-sm opacity-75">This direction is speculative; the map below is a proposal, not research data.</p></div>
           </div>
         </div>
       </section>
@@ -167,8 +179,7 @@ export function ThorntonsExperience() {
         <div className="thorntons-positioning-layout">
           <figure className="thorntons-map">
             <figcaption className="thorntons-map-caption">
-              Perceptual map showing Thorntons moving from a familiar, mass-market
-              position toward contemporary premium craft.
+              Illustrative strategy map, not measured consumer perception. The starting point and proposed direction are hypotheses to test.
             </figcaption>
 
             <span className="thorntons-map-axis thorntons-map-axis--x" aria-hidden="true" />
@@ -191,7 +202,7 @@ export function ThorntonsExperience() {
 
             <div className="thorntons-map-point thorntons-map-point--today">
               <span className="thorntons-map-dot" aria-hidden="true" />
-              <p><strong>Thorntons today</strong><span>Familiar heritage</span></p>
+              <p><strong>Starting hypothesis</strong><span>Familiar heritage</span></p>
             </div>
             <div className="thorntons-map-point thorntons-map-point--proposed">
               <span className="thorntons-map-dot" aria-hidden="true" />
@@ -204,8 +215,7 @@ export function ThorntonsExperience() {
               From familiar heritage <em>to contemporary craft.</em>
             </h2>
             <p>
-              The aim is not to abandon Thorntons&apos; heritage, but to make it signal
-              quality, craftsmanship and desirability.
+              The decision was to use existing heritage as proof of making: keep the recognisable name, give cocoa a visual role, then let people encounter the craft through a product and an experience.
             </p>
           </div>
         </div>
@@ -232,7 +242,7 @@ export function ThorntonsExperience() {
             <em>when people can feel the craft behind it.</em>
           </h2>
           <p className="thorntons-insight-copy">
-            Thorntons did not need to abandon its history. The opportunity was to make it relevant again through cocoa, making and contemporary indulgence.
+            This is a strategic interpretation of public brand and category material, not a validated consumer insight. The work tests whether showing the ingredient and the making can make heritage feel more relevant.
           </p>
         </div>
         <div className="thorntons-shift">
@@ -437,10 +447,10 @@ export function ThorntonsExperience() {
           <h2>Measures, not manufactured results.</h2>
         </div>
         <dl>
-          <div><dt>Brand</dt><dd>Stronger association with craftsmanship and premium quality.</dd></div>
-          <div><dt>Engagement</dt><dd>Workshop participation, saves, shares and earned content.</dd></div>
-          <div><dt>Commercial</dt><dd>Premium-range sales, gifting conversion and basket value.</dd></div>
-          <div><dt>Experience</dt><dd>Repeat attendance and post-event purchase behaviour.</dd></div>
+          <div><dt>Brand</dt><dd>Compare current and proposed packaging in a blinded perception study: craft, quality and willingness to pay.</dd></div>
+          <div><dt>Engagement</dt><dd>Pilot the atelier; track bookings, attendance and what participants remember about the making.</dd></div>
+          <div><dt>Commercial</dt><dd>In a controlled retail test, compare gifting conversion and basket value against the current presentation.</dd></div>
+          <div><dt>Experience</dt><dd>Follow up after the event to measure repeat interest and purchase, rather than treating attendance as success alone.</dd></div>
         </dl>
       </section>
 
@@ -449,7 +459,7 @@ export function ThorntonsExperience() {
         <div className="thorntons-finale-shade" />
         <div>
           <p>Thorntons / Speculative rebrand</p>
-          <h2>A century of heritage,<br /><em>made desirable again.</em></h2>
+          <h2>A century of heritage,<br /><em>expressed through craft.</em></h2>
           <span>Brand strategy · Identity · Experience</span>
         </div>
       </section>
