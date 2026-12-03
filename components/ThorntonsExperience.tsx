@@ -1,9 +1,9 @@
 "use client";
 
 import Image from "next/image";
-import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { SiteHeader } from "@/components/SiteHeader";
+import { CaseStudyContact } from "@/components/CaseStudyContact";
 
 function clamp(value: number) {
   return Math.min(1, Math.max(0, value));
@@ -125,6 +125,12 @@ export function ThorntonsExperience() {
           <h1 id="thorntons-title">Can heritage feel desirable again?</h1>
           <p>Brand repositioning · Visual identity · Brand experience</p>
         </div>
+      </section>
+
+      <section className="bg-[#FAFAF8] px-6 py-8 text-[#111] md:px-12" aria-label="Project role">
+        <p className="mx-auto max-w-6xl text-sm leading-relaxed text-[#666]">
+          <span className="font-semibold text-[#111]">My role:</span> I developed the positioning, visual identity, packaging system and atelier concept for this independent speculative rebrand.
+        </p>
       </section>
 
       <section id="problem" className="thorntons-strategy" data-scroll-progress>
@@ -464,10 +470,7 @@ export function ThorntonsExperience() {
         </div>
       </section>
 
-      <section className="thorntons-handoff">
-        <p>The brand world recedes. The portfolio continues.</p>
-        <Link href="/#investigations">All work</Link>
-      </section>
+      <CaseStudyContact />
     </main>
   );
 }

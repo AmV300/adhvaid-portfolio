@@ -6,6 +6,7 @@ import { DayInMotion } from "@/components/DayInMotion";
 import { DesignPrinciples } from "@/components/DesignPrinciples";
 import { CampaignInAction } from "@/components/CampaignInAction";
 import { CampaignExtensions } from "@/components/CampaignExtensions";
+import { CaseStudyContact } from "@/components/CaseStudyContact";
 
 export const metadata: Metadata = {
   title: "Move Softly",
@@ -171,6 +172,7 @@ export default function MoveSoftlyCaseStudy() {
           </Link>
         </div>
       </section>
+      <CaseStudyContact />
     </main>
   );
 }

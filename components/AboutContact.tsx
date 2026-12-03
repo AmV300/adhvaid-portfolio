@@ -22,8 +22,9 @@ export function AboutContact() {
 
           <p className="about-contact-copy">
             I’m Adhvaid, a master’s graduate in Marketing &amp; Brand Management.
-            My independent projects explore consumer insight, positioning and campaign strategy.
-            I’m seeking junior brand or marketing strategy roles, with Bengaluru my first preference. I’m open to relocating and to remote or hybrid work.
+            My independent projects explore audience tensions, positioning and campaign strategy.
+            They show how I turn a working hypothesis into a clear direction and carry it through the work.
+            I’m seeking junior brand or marketing strategy roles.
           </p>
         </div>
 
