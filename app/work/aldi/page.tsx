@@ -11,6 +11,9 @@ export const metadata: Metadata = {
   title: "Care, Not Compromise",
   description:
     "An independent brand strategy investigation exploring how Aldi could make value feel more human.",
+  alternates: { canonical: "/work/aldi" },
+  openGraph: { url: "/work/aldi", images: [{ url: "/work/aldi/opengraph-image", width: 1200, height: 630, alt: "Aldi UK strategy concept by Adhvaid MV" }] },
+  twitter: { card: "summary_large_image", images: ["/work/aldi/opengraph-image"] },
 };
 
 const navigation = [
@@ -48,7 +51,7 @@ export default function AldiCaseStudy() {
 
       <CaseStudyNav items={navigation} />
 
-      <article className="mx-auto max-w-7xl space-y-28 px-6 pb-28 pt-20 md:space-y-40 md:px-10 md:pb-40 md:pt-28">
+      <article className="mx-auto max-w-7xl space-y-20 px-6 pb-20 pt-16 md:space-y-28 md:px-10 md:pb-28 md:pt-20">
         <section id="overview" className="case-study-anchor">
           <div className="flex items-baseline justify-between gap-4 border-t border-[#111111]/15 pt-5">
             <p className="text-xs uppercase tracking-[0.2em] text-[#6B6B6B] md:text-sm">
@@ -286,7 +289,7 @@ export default function AldiCaseStudy() {
             </div>
           </div>
 
-          <div className="mt-20 space-y-28 md:space-y-40">
+          <div className="mt-14 space-y-20 md:space-y-28">
             <section className="grid gap-10 md:grid-cols-12 md:items-center">
               <div className="md:col-span-5">
                 <p className="text-xs uppercase tracking-[0.14em] text-[#6B6B6B]">
@@ -635,7 +638,11 @@ export default function AldiCaseStudy() {
               rel="noreferrer"
               className="inline-flex min-h-11 items-center gap-3 border-b border-[#111111] py-2 text-sm font-medium"
             >
-              View full strategy deck <span aria-hidden="true">↗</span>
+              Open strategy deck (PDF, new tab) <span aria-hidden="true">↗</span>
+            </a>
+
+            <a href="/presentations/aldi-brand-strategy-deck.pdf" download="Adhvaid-MV-Aldi-Strategy.pdf" className="inline-flex min-h-11 items-center gap-3 border-b border-[#111111]/35 py-2 text-sm text-[#6B6B6B]">
+              Download deck (PDF) <span aria-hidden="true">↓</span>
             </a>
 
             <Link
