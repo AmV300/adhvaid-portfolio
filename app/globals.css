@@ -1598,7 +1598,7 @@ body {
 
 /* Compact, text-led homepage ending. */
 .about-contact {
-  --about-ground: #465342;
+  --about-ground: #365641;
   --about-text: #f5f2eb;
   --about-muted: #cbd0c3;
   --about-serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
@@ -1621,7 +1621,7 @@ body {
 }
 
 .about-contact-heading {
-  grid-column: 1 / span 5;
+  grid-column: 1 / span 6;
 }
 
 .about-contact-label {
@@ -1633,13 +1633,13 @@ body {
 }
 
 .about-contact h2 {
-  max-width: 30rem;
+  max-width: 38rem;
   margin-top: 1.4rem;
   font-family: var(--about-serif);
   font-size: clamp(2.7rem, 4.6vw, 5rem);
   font-weight: 400;
-  line-height: 0.98;
-  letter-spacing: -0.045em;
+  line-height: 1.12;
+  letter-spacing: -0.035em;
 }
 
 .about-contact-copy {
