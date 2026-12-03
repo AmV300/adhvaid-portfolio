@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 export function HomeOpeningSequence() {
   return (
@@ -14,6 +15,7 @@ export function HomeOpeningSequence() {
         className="cinema-image"
       />
       <header className="cinema-header">
+        <Link className="cinema-home-link" href="/" aria-label="Adhvaid MV home">AMV.</Link>
         <nav aria-label="Primary navigation">
           <a href="#investigations">Work</a>
           <a href="#about">About</a>

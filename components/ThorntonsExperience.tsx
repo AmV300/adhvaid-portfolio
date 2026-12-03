@@ -466,8 +466,7 @@ export function ThorntonsExperience() {
 
       <section className="thorntons-handoff">
         <p>The brand world recedes. The portfolio continues.</p>
-        <Link href="/work/aldi">Next investigation <span aria-hidden="true">→</span></Link>
-        <Link href="/#investigations">All investigations</Link>
+        <Link href="/#investigations">All work</Link>
       </section>
     </main>
   );

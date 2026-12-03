@@ -34,13 +34,13 @@ export function SiteHeader() {
 
         <div className="site-header-links flex min-w-0 items-center gap-2.5 overflow-x-auto text-[0.72rem] text-[#6B6B6B] sm:gap-6 sm:text-sm">
           <Link href="/#investigations" className="inline-flex min-h-11 items-center whitespace-nowrap rounded-sm py-2 outline-none transition-colors hover:text-[#111111] focus-visible:ring-2 focus-visible:ring-[#111111] focus-visible:ring-offset-2">
-            Investigations
+          Work
           </Link>
           <Link href="/#about" className="inline-flex min-h-11 items-center whitespace-nowrap rounded-sm py-2 outline-none transition-colors hover:text-[#111111] focus-visible:ring-2 focus-visible:ring-[#111111] focus-visible:ring-offset-2">
-            Observer
+            About
           </Link>
           <Link href="/#contact" className="inline-flex min-h-11 items-center whitespace-nowrap rounded-sm py-2 outline-none transition-colors hover:text-[#111111] focus-visible:ring-2 focus-visible:ring-[#111111] focus-visible:ring-offset-2">
-            Conversation
+            Let’s talk
           </Link>
         </div>
       </nav>
