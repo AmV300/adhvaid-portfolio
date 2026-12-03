@@ -30,20 +30,6 @@ export const projects: Project[] = [
   },
   {
     number: "02",
-    title: "Comfort that doesn’t clock out",
-    client: "Move Softly",
-    type: "Brand Strategy · Creative Campaign",
-    question: "How can a brand stay present through life in motion?",
-    description:
-      "Positioning comfort as a steady companion through the changing rhythms of everyday life.",
-    href: "/work/move-softly",
-    image: "/images/move-softly/move-softly-hero.png",
-    imageAlt: "A commuter walking beside a city bridge",
-    imagePosition: "right",
-    status: "Independent concept project",
-  },
-  {
-    number: "03",
     title: "Can heritage feel desirable again?",
     client: "Thorntons",
     type: "Brand Repositioning · Visual Identity",
@@ -55,5 +41,19 @@ export const projects: Project[] = [
     imageAlt: "Open box of assorted dark chocolates dusted with cocoa",
     imagePosition: "left",
     status: "Independent speculative rebrand",
+  },
+  {
+    number: "03",
+    title: "Comfort that doesn’t clock out",
+    client: "Move Softly",
+    type: "Brand Strategy · Creative Campaign",
+    question: "How can a brand stay present through life in motion?",
+    description:
+      "Positioning comfort as a steady companion through the changing rhythms of everyday life.",
+    href: "/work/move-softly",
+    image: "/images/move-softly/move-softly-hero.png",
+    imageAlt: "A commuter walking beside a city bridge",
+    imagePosition: "right",
+    status: "Independent concept project",
   },
 ];
