@@ -10,13 +10,7 @@
 
   /* Height of the sticky site header, used for hero sizing and scroll-margin
      so anchored sections never land underneath the nav. */
-  --header-height: 76px;
-}
-
-@media (min-width: 640px) {
-  :root {
-    --header-height: 92px;
-  }
+  --header-height: 44px;
 }
 
 * {

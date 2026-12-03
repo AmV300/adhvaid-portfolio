@@ -22,7 +22,7 @@ export function SiteHeader() {
     <header data-scrolled={isScrolled} className="site-header">
       <nav
         aria-label="Primary navigation"
-        className="mx-auto flex w-full max-w-7xl items-center justify-between gap-3 px-4 py-4 sm:gap-6 sm:px-6 sm:py-6 md:px-10"
+        className="mx-auto flex h-11 w-full max-w-7xl items-center justify-between gap-3 px-4 sm:gap-6 sm:px-6 md:px-10"
       >
         <Link
           href="/"
