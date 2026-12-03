@@ -376,11 +376,28 @@ export function ThorntonsExperience() {
         </div>
       </section>
 
-      <section className="thorntons-voice">
-        <p className="thorntons-section-label">Brand voice</p>
-        <article><span>Knowledgeable, never pretentious</span><h2>Dark cocoa. Roasted hazelnut. Nothing there by accident.</h2></article>
-        <article><span>Indulgent, not excessive</span><h2>Made slowly. Worth eating slowly.</h2></article>
-        <article><span>Warm, not ceremonial</span><h2>For sharing, gifting, or keeping entirely to yourself.</h2></article>
+      <section className="thorntons-voice" aria-labelledby="thorntons-voice-title">
+        <div className="thorntons-voice-layout">
+          <div className="thorntons-voice-intro">
+            <p className="thorntons-section-label">Brand voice</p>
+            <h2 id="thorntons-voice-title">The craft speaks plainly.</h2>
+            <p>A proposed tone that gives flavour the lead and makes room for the small ways people enjoy and share chocolate.</p>
+          </div>
+          <div className="thorntons-voice-examples">
+            <article>
+              <h3>Clear about flavour</h3>
+              <blockquote>Dark cocoa, roasted hazelnut, a little sea salt.</blockquote>
+            </article>
+            <article>
+              <h3>Indulgent, not excessive</h3>
+              <blockquote>A square for now. Another for later.</blockquote>
+            </article>
+            <article>
+              <h3>Warm, not ceremonial</h3>
+              <blockquote>For sharing, or keeping entirely to yourself.</blockquote>
+            </article>
+          </div>
+        </div>
       </section>
 
       <section id="experience" className="thorntons-anchor thorntons-atelier" data-scroll-progress>
