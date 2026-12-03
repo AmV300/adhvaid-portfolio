@@ -583,9 +583,6 @@ body {
 .thorntons-finale span { font-size: 0.67rem; letter-spacing: 0.18em; text-transform: uppercase; }
 .thorntons-finale h2 { max-width: 75rem; margin: 1.5rem 0 2.5rem; font-size: clamp(3.4rem, 8vw, 9rem); line-height: 0.9; letter-spacing: -0.06em; }
 .thorntons-finale h2 em { color: #ccbbae; }
-.thorntons-handoff { display: flex; align-items: center; gap: 2rem; min-height: 45svh; padding: clamp(3rem, 8vw, 8rem); background: #fafaf8; color: #111; }
-.thorntons-handoff p { margin-right: auto; color: #777; }
-.thorntons-handoff a { padding-bottom: 0.35rem; border-bottom: 1px solid rgb(17 17 17 / 0.35); }
 
 @media (max-width: 800px) {
   .thorntons-hero { padding-top: 6.5rem; }
@@ -658,8 +655,6 @@ body {
   .thorntons-measure { grid-template-columns: 1fr; padding-inline: 1.5rem; }
   .thorntons-measure dl > div { grid-template-columns: 1fr; gap: 0.7rem; }
   .thorntons-finale { padding: 2rem 1.5rem 4rem; }
-  .thorntons-handoff { align-items: flex-start; flex-direction: column; padding-inline: 1.5rem; }
-  .thorntons-handoff p { margin-right: 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {

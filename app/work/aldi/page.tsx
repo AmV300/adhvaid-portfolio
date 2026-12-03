@@ -6,6 +6,7 @@ import { CaseStudyNav } from "@/components/CaseStudyNav";
 import { HeroFilmFrames } from "@/components/HeroFilmFrames";
 import { AldiStrategySequence } from "@/components/AldiStrategySequence";
 import { SiteHeader } from "@/components/SiteHeader";
+import { CaseStudyContact } from "@/components/CaseStudyContact";
 
 export const metadata: Metadata = {
   title: "Care, Not Compromise",
@@ -654,6 +655,7 @@ export default function AldiCaseStudy() {
           </div>
         </section>
       </article>
+      <CaseStudyContact />
     </main>
   );
 }
