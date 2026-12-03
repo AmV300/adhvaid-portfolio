@@ -44,7 +44,7 @@ export function MoveSoftlyHero() {
         </div>
 
         <div className="flex flex-col gap-2 border-t border-white/30 pt-4 text-xs text-white/70 md:flex-row md:items-center md:justify-between">
-          <p>Brand Narrative · Campaign Concept</p>
+          <p>Speculative Campaign · Creative Direction</p>
           <p>Independent concept project</p>
         </div>
       </div>

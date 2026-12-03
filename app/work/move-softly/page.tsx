@@ -36,16 +36,15 @@ export default function MoveSoftlyCaseStudy() {
 
           <div className="lg:col-span-5 lg:pt-16">
             <p className="max-w-md text-lg leading-relaxed text-[#6B6B6B]">
-              Most footwear advertising imagines the pause: the sofa, the
-              weekend, the moment after. Move Softly asks what ease could feel
-              like while life is still moving.
+              What if comfort stayed with you through the busiest parts of the
+              day, rather than feeling like a reward at the end?
             </p>
 
             <p className="mt-5 max-w-md text-sm leading-relaxed text-[#7A7A74]">
-              Built as a self-initiated concept, the project uses familiar
-              commuter routines as a creative hypothesis. A live version would
-              test the audience tension and product promise with customer
-              research.
+              A self-initiated footwear campaign concept exploring how all-day
+              comfort could be expressed through everyday moments of movement.
+              A live version would test the audience tension and product promise
+              with customer research.
             </p>
 
             <div className="mt-12 border-t border-[#111111]/15">
@@ -121,7 +120,7 @@ export default function MoveSoftlyCaseStudy() {
           <div className="lg:col-span-5 lg:pt-16">
             <p className="max-w-md text-lg leading-relaxed text-[#6B6B6B]">
               Move Softly became less about promising softness and more about
-              proving consistency. The campaign works when that promise remains
+              making the idea of consistency visible. The campaign works when that promise remains
               present without asking the day—or the person moving through it—to
               slow down.
             </p>

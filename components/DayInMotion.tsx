@@ -54,12 +54,15 @@ export function DayInMotion() {
       <div className="mx-auto max-w-7xl px-6 md:px-10">
         <div className="max-w-3xl">
           <p className="text-sm uppercase tracking-[0.16em] text-[#6B6B6B]">
-            A Day in Motion
+            Visual Narrative
           </p>
 
           <h2 className="font-display mt-6 text-5xl font-medium leading-[0.98] tracking-[-0.06em] md:text-7xl">
-            One day. No pause button.
+            A day in motion.
           </h2>
+          <p className="mt-6 max-w-xl text-lg leading-relaxed text-[#6B6B6B]">
+            Four imagined moments trace the same promise from morning to evening.
+          </p>
         </div>
 
         <CardCarousel
