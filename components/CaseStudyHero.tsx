@@ -38,10 +38,10 @@ export function CaseStudyHero({
         <div className="mx-auto flex h-full max-w-7xl flex-col justify-between px-6 py-8 md:px-10 md:py-12">
           <div className="flex flex-col gap-3">
   <Link
-    href="/"
+    href="/#investigations"
     className="w-fit text-xs uppercase tracking-[0.16em] text-white/80 transition-opacity hover:opacity-60"
   >
-    ← Investigations
+    ← All work
   </Link>
 
   <p className="text-xs uppercase tracking-[0.16em] text-white/70">

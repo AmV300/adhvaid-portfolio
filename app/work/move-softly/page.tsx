@@ -11,6 +11,9 @@ export const metadata: Metadata = {
   title: "Move Softly",
   description:
     "A creative campaign investigation designed around the changing rhythms of everyday life.",
+  alternates: { canonical: "/work/move-softly" },
+  openGraph: { url: "/work/move-softly", images: [{ url: "/work/move-softly/opengraph-image", width: 1200, height: 630, alt: "Move Softly campaign concept by Adhvaid MV" }] },
+  twitter: { card: "summary_large_image", images: ["/work/move-softly/opengraph-image"] },
 };
 
 export default function MoveSoftlyCaseStudy() {
@@ -150,7 +153,11 @@ export default function MoveSoftlyCaseStudy() {
             rel="noreferrer"
             className="inline-flex min-h-11 items-center gap-3 border-b border-[#111111] py-2 text-sm font-medium"
           >
-            View original presentation <span aria-hidden="true">↗</span>
+            Open original presentation (PDF, new tab) <span aria-hidden="true">↗</span>
+          </a>
+
+          <a href="/presentations/move-softly.pdf" download="Adhvaid-MV-Move-Softly.pdf" className="inline-flex min-h-11 items-center gap-3 border-b border-[#111111]/35 py-2 text-sm text-[#6B6B6B]">
+            Download presentation (PDF) <span aria-hidden="true">↓</span>
           </a>
 
           <Link
@@ -158,6 +165,9 @@ export default function MoveSoftlyCaseStudy() {
             className="inline-flex min-h-11 items-center gap-3 border-b border-[#111111]/35 py-2 text-sm text-[#6B6B6B] transition-colors hover:text-[#111111]"
           >
             Previous investigation <span aria-hidden="true">←</span>
+          </Link>
+          <Link href="/work/thorntons" className="inline-flex min-h-11 items-center gap-3 border-b border-[#111111]/35 py-2 text-sm text-[#6B6B6B]">
+            Next investigation <span aria-hidden="true">→</span>
           </Link>
         </div>
       </section>
