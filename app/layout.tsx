@@ -17,10 +17,7 @@ const spaceGrotesk = localFont({
   variable: "--font-display",
 });
 
-const productionHost = process.env.VERCEL_PROJECT_PRODUCTION_URL;
-const siteUrl = productionHost
-  ? `https://${productionHost}`
-  : "http://localhost:3000";
+const siteUrl = "https://adhvaid-portfolio.vercel.app";
 
 const portfolioTitle = "Adhvaid MV — Brand Strategy & Marketing";
 const portfolioDescription =
@@ -33,13 +30,16 @@ export const metadata: Metadata = {
     template: "%s — Adhvaid MV",
   },
   description: portfolioDescription,
+  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
+    siteName: "Adhvaid MV",
+    url: "/",
     title: portfolioTitle,
     description: portfolioDescription,
     images: [
       {
-        url: "/og.png",
+        url: "/opengraph-image",
         width: 1200,
         height: 630,
         alt: "Adhvaid MV portfolio",
@@ -50,7 +50,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: portfolioTitle,
     description: portfolioDescription,
-    images: ["/og.png"],
+    images: ["/opengraph-image"],
   },
 };
 
