@@ -300,11 +300,13 @@ export default function AldiCaseStudy() {
                   A receipt that recognises the choice.
                 </h3>
                 <p className="mt-6 max-w-lg text-lg leading-relaxed text-[#6B6B6B]">
-                  At checkout, the concept adds one line beneath the existing
-                  savings total. It repeats the exact amount saved and frames
-                  it as money kept—recognising the decision without inventing a
-                  personal goal. The £8.40 shown here is illustrative, not a
-                  measured customer saving.
+                  At checkout, the concept would frame a verified basket
+                  difference as money kept, without inventing a personal goal.
+                  The proposed basis is the same-day price of a like-for-like
+                  basket at a named comparison supermarket minus its Aldi price,
+                  including items where Aldi costs more. Unmatched products
+                  would be excluded; the comparator, date and method disclosed.
+                  The £8.40 shown here is illustrative, not a measured saving.
                 </p>
               </div>
 
@@ -317,6 +319,9 @@ export default function AldiCaseStudy() {
                     </p>
                     <p className="font-display mt-3 text-5xl font-medium tracking-[-0.06em]">
                       £8.40
+                    </p>
+                    <p className="mt-3 text-[0.65rem] leading-relaxed text-[#6B6B6B]">
+                      Illustrative · versus a matched basket at a named supermarket
                     </p>
                   </div>
                   <p className="font-display text-2xl font-medium leading-tight tracking-[-0.04em]">
@@ -376,11 +381,12 @@ export default function AldiCaseStudy() {
                   Seeing value accumulate.
                 </h3>
                 <p className="mt-6 max-w-lg text-lg leading-relaxed text-[#6B6B6B]">
-                  The app helps customers recognise progress over time and
-                  privately connect it to a goal they choose. No badges,
-                  streaks or competition—this is reflection, not gamification.
-                  The amounts in the mockup are illustrative; a real version
-                  would need a defined, verifiable savings calculation.
+                  The app would add the basket differences across receipts for
+                  the month and six-month totals, with each comparator and date
+                  available to inspect. Customers could privately connect that
+                  progress to a goal they choose. The amounts are illustrative;
+                  live prices, product matches and the calculation would need
+                  independent validation before launch.
                 </p>
               </div>
             </section>
