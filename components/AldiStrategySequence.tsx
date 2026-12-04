@@ -154,10 +154,10 @@ export function AldiStrategySequence() {
                   The unresolved opportunity
                 </p>
                 <p className="font-display mt-5 text-4xl font-medium leading-[1.02] tracking-[-0.055em] md:text-6xl">
-                  Aldi already proves what customers save.
+                  Aldi already talks about how much shoppers can save.
                 </p>
                 <p className="mt-7 max-w-2xl text-lg leading-relaxed text-[#6B6B6B] md:text-xl">
-                  But the number is only half the story.
+                  But a price comparison cannot show why that money matters.
                 </p>
               </div>
 

@@ -300,13 +300,12 @@ export default function AldiCaseStudy() {
                   A receipt that recognises the choice.
                 </h3>
                 <p className="mt-6 max-w-lg text-lg leading-relaxed text-[#6B6B6B]">
-                  At checkout, the concept would frame a verified basket
-                  difference as money kept, without inventing a personal goal.
-                  The proposed basis is the same-day price of a like-for-like
-                  basket at a named comparison supermarket minus its Aldi price,
-                  including items where Aldi costs more. Unmatched products
-                  would be excluded; the comparator, date and method disclosed.
-                  The £8.40 shown here is illustrative, not a measured saving.
+                  The receipt would show the difference between what a basket
+                  costs at Aldi and what the same items cost at one named
+                  supermarket that day. Items that cost more at Aldi would count
+                  too; unmatched products would be left out. The store, date and
+                  method would be shown. The £8.40 is just an example. Real
+                  prices and product matches would need checking.
                 </p>
               </div>
 
@@ -376,12 +375,11 @@ export default function AldiCaseStudy() {
                   Seeing value accumulate.
                 </h3>
                 <p className="mt-6 max-w-lg text-lg leading-relaxed text-[#6B6B6B]">
-                  The app would add the basket differences across receipts for
-                  the month and six-month totals, with each comparator and date
-                  available to inspect. Customers could privately connect that
-                  progress to a goal they choose. The amounts are illustrative;
-                  live prices, product matches and the calculation would need
-                  independent validation before launch.
+                  The app would add up the price differences from each shop to
+                  show a monthly and six-month total. It would also count trips
+                  where Aldi cost more. Shoppers could privately connect their
+                  progress to a goal they choose. These figures are examples;
+                  real totals would need checked prices and product matches.
                 </p>
               </div>
             </section>
@@ -527,7 +525,7 @@ export default function AldiCaseStudy() {
                 phase: "At checkout",
                 action: "Make progress visible",
                 description:
-                  "The receipt repeats the exact amount saved and frames it as money kept.",
+                  "The receipt shows a checked saving and a line about what it could make possible.",
                 touchpoint: "Receipt",
               },
               {
