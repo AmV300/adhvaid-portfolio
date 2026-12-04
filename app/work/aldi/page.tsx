@@ -387,17 +387,14 @@ export default function AldiCaseStudy() {
             </section>
 
             <section>
-              <div className="grid gap-10 md:grid-cols-12 md:items-start">
-                <div className="md:col-span-5">
-                  <p className="text-xs uppercase tracking-[0.14em] text-[#6B6B6B]">
-                    03 · In-store
-                  </p>
-                  <h3 className="font-display mt-5 text-4xl font-medium leading-tight tracking-[-0.05em] md:text-5xl">
-                    Bringing meaning into the everyday shop.
-                  </h3>
-                </div>
-
-                <p className="max-w-2xl text-lg leading-relaxed text-[#6B6B6B] md:col-span-7 md:self-end">
+              <div className="grid gap-x-10 md:grid-cols-12">
+                <p className="text-xs uppercase tracking-[0.14em] text-[#6B6B6B] md:col-span-12">
+                  03 · In-store
+                </p>
+                <h3 className="font-display mt-5 text-4xl font-medium leading-tight tracking-[-0.05em] md:col-span-5 md:text-5xl">
+                  Bringing meaning into the everyday shop.
+                </h3>
+                <p className="mt-10 max-w-2xl text-lg leading-relaxed text-[#6B6B6B] md:col-span-7 md:mt-5">
                   The campaign appears sparingly in the environment. It
                   recognises thoughtful choices without covering the store in
                   emotional messaging or replacing useful price information.
@@ -548,7 +545,7 @@ export default function AldiCaseStudy() {
                   <p>{phase}</p>
                 </div>
 
-                <h3 className="font-display mt-12 text-3xl font-medium leading-tight tracking-[-0.045em]">
+                <h3 className="font-display mt-12 text-3xl font-medium leading-tight tracking-[-0.045em] md:min-h-[2.5em]">
                   {action}
                 </h3>
                 <p className="mt-5 text-sm leading-relaxed text-[#5F5F5A]">
