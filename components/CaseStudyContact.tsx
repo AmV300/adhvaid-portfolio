@@ -29,7 +29,7 @@ export function CaseStudyContact() {
               href="mailto:adhvaidmv@gmail.com"
               className="inline-flex min-h-11 items-center gap-2 border-b border-[#111]/40 hover:border-[#111]"
             >
-              Email Adhvaid <span aria-hidden="true">↗</span>
+              Email me <span aria-hidden="true">↗</span>
             </a>
             <Link
               href="/#investigations"
