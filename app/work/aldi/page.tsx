@@ -320,14 +320,9 @@ export default function AldiCaseStudy() {
                     <p className="font-display mt-3 text-5xl font-medium tracking-[-0.06em]">
                       £8.40
                     </p>
-                    <p className="mt-3 text-[0.65rem] leading-relaxed text-[#6B6B6B]">
-                      Illustrative · versus a matched basket at a named supermarket
-                    </p>
                   </div>
                   <p className="font-display text-2xl font-medium leading-tight tracking-[-0.04em]">
-                    You saved £8.40 today.
-                    <br />
-                    £8.40 kept for
+                    More room for
                     <br />
                     whatever matters next.
                   </p>
