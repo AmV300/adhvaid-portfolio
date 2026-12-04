@@ -300,12 +300,13 @@ export default function AldiCaseStudy() {
                   A receipt that recognises the choice.
                 </h3>
                 <p className="mt-6 max-w-lg text-lg leading-relaxed text-[#6B6B6B]">
-                  The receipt would show the difference between what a basket
-                  costs at Aldi and what the same items cost at one named
-                  supermarket that day. Items that cost more at Aldi would count
-                  too; unmatched products would be left out. The store, date and
-                  method would be shown. The £8.40 is just an example. Real
-                  prices and product matches would need checking.
+                  Shoppers would see one number on the receipt: how much less
+                  their basket cost at Aldi than the same items at one named
+                  supermarket that day. They would not see which individual
+                  products cost more or less. Those prices would still count in
+                  the calculation; products without a reliable match would be
+                  left out. The £8.40 is just an example. Real prices and
+                  product matches would need checking.
                 </p>
               </div>
 
@@ -375,11 +376,12 @@ export default function AldiCaseStudy() {
                   Seeing value accumulate.
                 </h3>
                 <p className="mt-6 max-w-lg text-lg leading-relaxed text-[#6B6B6B]">
-                  The app would add up the price differences from each shop to
-                  show a monthly and six-month total. It would also count trips
-                  where Aldi cost more. Shoppers could privately connect their
-                  progress to a goal they choose. These figures are examples;
-                  real totals would need checked prices and product matches.
+                  The app would add up those basket comparisons in the
+                  background. It would show a monthly or six-month saving only
+                  when the overall total is positive, without listing products
+                  that cost more or less. Shoppers could privately connect that
+                  total to a goal. These figures are examples; real totals
+                  would need checked prices and product matches.
                 </p>
               </div>
             </section>
