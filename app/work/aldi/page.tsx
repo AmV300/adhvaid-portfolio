@@ -394,7 +394,7 @@ export default function AldiCaseStudy() {
                 <h3 className="font-display mt-5 text-4xl font-medium leading-tight tracking-[-0.05em] md:col-span-5 md:text-5xl">
                   Bringing meaning into the everyday shop.
                 </h3>
-                <p className="mt-10 max-w-2xl text-lg leading-relaxed text-[#6B6B6B] md:col-span-7 md:mt-5">
+                <p className="mt-10 max-w-2xl text-lg leading-relaxed text-[#6B6B6B] md:col-span-7 md:mt-9">
                   The campaign appears sparingly in the environment. It
                   recognises thoughtful choices without covering the store in
                   emotional messaging or replacing useful price information.
