@@ -40,7 +40,7 @@ export function AboutContact() {
           </a>
 
           <div className="about-secondary-links">
-            <a href="/documents/adhvaid-mv-resume.pdf" download="Adhvaid-MV-CV.pdf">
+            <a href="/documents/adhvaid-resume.pdf" download="Adhvaid Resume.pdf">
               Download CV (PDF) <span aria-hidden="true">↓</span>
             </a>
             <a

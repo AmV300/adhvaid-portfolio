@@ -19,8 +19,8 @@ export function CaseStudyContact() {
           </p>
           <div className="mt-7 flex flex-wrap gap-x-7 gap-y-3 text-sm">
             <a
-              href="/documents/adhvaid-mv-resume.pdf"
-              download="Adhvaid-MV-CV.pdf"
+              href="/documents/adhvaid-resume.pdf"
+              download="Adhvaid Resume.pdf"
               className="inline-flex min-h-11 items-center gap-2 border-b border-[#111]/40 hover:border-[#111]"
             >
               Download CV (PDF) <span aria-hidden="true">↓</span>

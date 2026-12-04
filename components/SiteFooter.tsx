@@ -83,8 +83,8 @@ export function SiteFooter() {
             </a>
 
             <a
-              href="/documents/adhvaid-mv-resume.pdf"
-              download="Adhvaid-MV-CV.pdf"
+              href="/documents/adhvaid-resume.pdf"
+              download="Adhvaid Resume.pdf"
               className="group inline-flex min-h-11 items-center gap-3 border-b border-[#F5F4EF]/50 py-2 transition-colors hover:border-[#F5F4EF] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5F4EF] focus-visible:ring-offset-4 focus-visible:ring-offset-[#191917]"
             >
               Download CV (PDF)
