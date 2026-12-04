@@ -424,17 +424,12 @@ body {
 .thorntons-pack--signature { z-index: 2; color: var(--cocoa); background: linear-gradient(135deg, #f5eee8, var(--cream) 58%, #d9cdc3); transform: translate(calc(45% + var(--progress) * 4%), -48%) rotate(2.5deg) translateZ(3rem); }
 .thorntons-pack--signature::before { opacity: 0.1; }
 
-.thorntons-gifting { display: grid; min-height: 130svh; grid-template-columns: 0.75fr 1.25fr; align-items: center; padding: clamp(4rem, 9vw, 10rem); background: var(--paper); }
+.thorntons-gifting { display: grid; min-height: 100svh; grid-template-columns: 0.75fr 1.25fr; gap: clamp(2rem, 5vw, 6rem); align-items: center; padding: clamp(4rem, 9vw, 10rem); background: var(--paper); }
 .thorntons-gift-copy h2 { max-width: 35rem; margin-top: 1rem; font-size: clamp(3rem, 6vw, 6.8rem); line-height: 0.93; letter-spacing: -0.055em; }
 .thorntons-gift-copy > p:last-child { max-width: 28rem; margin-top: 2rem; color: rgb(46 28 25 / 0.6); line-height: 1.65; }
-.thorntons-gift-stage { position: relative; height: min(40rem, 60vw); perspective: 1200px; }
-.thorntons-gift-base,
-.thorntons-gift-lid { position: absolute; left: 50%; top: 50%; width: min(34rem, 52vw); aspect-ratio: 1.45; transform: translate(-50%, -50%); }
-.thorntons-gift-base { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; padding: 2rem; border: 1.3rem solid #241411; background: #b9986a; box-shadow: 0 3rem 5rem rgb(46 28 25 / 0.2); }
-.thorntons-gift-base i { display: block; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #7b4d3d, #2b1512 70%); box-shadow: inset 0 0 0 0.3rem rgb(237 229 221 / 0.12); }
-.thorntons-gift-lid { z-index: 2; display: flex; align-items: center; justify-content: center; gap: 1.5rem; background: var(--cocoa); color: var(--cream); box-shadow: 0 3rem 5rem rgb(46 28 25 / 0.25); transform: translate(-50%, calc(-50% - var(--progress) * 25rem)) rotateX(calc(var(--progress) * 10deg)); }
-.thorntons-gift-name { font: italic clamp(2.5rem, 6vw, 5rem)/1 Georgia, serif; }
-.thorntons-gift-lid .thorntons-cocoa-mark { width: 4rem; }
+.thorntons-gift-stage { position: relative; width: 100%; aspect-ratio: 1.22; overflow: hidden; background: #1b110f; box-shadow: 0 2rem 4rem rgb(46 28 25 / 0.13); }
+.thorntons-gift-stage img { object-fit: cover; object-position: 57% center; }
+.thorntons-gift-stage figcaption { position: absolute; bottom: 1.5rem; left: 1.5rem; color: var(--cream); font-size: 0.75rem; letter-spacing: 0.17em; text-shadow: 0 1px 8px #1b110f; }
 
 .thorntons-voice { padding: clamp(4.5rem, 8vw, 8rem) clamp(1.5rem, 8vw, 8rem); background: var(--cream); }
 .thorntons-voice-layout { display: grid; max-width: 88rem; margin: 0 auto; gap: clamp(3rem, 8vw, 8rem); grid-template-columns: minmax(16rem, 0.8fr) minmax(0, 1.2fr); }
@@ -527,10 +522,7 @@ body {
   .thorntons-pack--caramel { transform: translate(-50%, -36%) rotate(1deg); }
   .thorntons-pack--signature { transform: translate(-22%, 46%) rotate(3deg); }
   .thorntons-gifting { display: block; padding: 6rem 1.5rem; }
-  .thorntons-gift-stage { height: 34rem; margin-top: 3rem; }
-  .thorntons-gift-base, .thorntons-gift-lid { width: min(28rem, 88vw); }
-  .thorntons-gift-base { gap: 0.65rem; padding: 1rem; border-width: 0.75rem; }
-  .thorntons-gift-lid { transform: translate(-50%, calc(-50% - var(--progress) * 14rem)) rotateX(calc(var(--progress) * 10deg)); }
+  .thorntons-gift-stage { margin-top: 3rem; aspect-ratio: 0.95; }
   .thorntons-voice-layout { grid-template-columns: 1fr; gap: 2.5rem; }
   .thorntons-voice-examples article { grid-template-columns: 1fr; gap: 0.75rem; }
   .thorntons-atelier-intro { inset: 0; width: 100%; height: 45svh; justify-content: start; padding: 4rem 1.5rem 2rem; background: linear-gradient(180deg, #17100f 82%, transparent); }
@@ -553,7 +545,6 @@ body {
   .thorntons-collage figure,
   .thorntons-logo-lockup,
   .thorntons-pack,
-  .thorntons-gift-lid,
   .thorntons-workbench { transform: none !important; }
   .thorntons-atelier { height: auto; }
   .thorntons-atelier-sticky { position: relative; height: auto; overflow: auto; }

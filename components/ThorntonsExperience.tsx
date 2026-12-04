@@ -362,18 +362,21 @@ export function ThorntonsExperience() {
         </div>
       </section>
 
-      <section className="thorntons-gifting" data-scroll-progress>
+      <section className="thorntons-gifting">
         <div className="thorntons-gift-copy">
           <p className="thorntons-section-label">The gifting ritual</p>
           <h2>For someone worth savouring it with.</h2>
           <p>The brand becomes physical in the small pause before a box is opened.</p>
         </div>
-        <div className="thorntons-gift-stage" aria-label="Thorntons gift box opening">
-          <div className="thorntons-gift-lid"><span className="thorntons-gift-name">Thorntons</span><CocoaMark /></div>
-          <div className="thorntons-gift-base">
-            {Array.from({ length: 12 }).map((_, index) => <i key={index} />)}
-          </div>
-        </div>
+        <figure className="thorntons-gift-stage">
+          <Image
+            src="/images/thorntons/gift-box-open.png"
+            fill
+            sizes="(max-width: 768px) 100vw, 58vw"
+            alt="An open chocolate gift box with individually finished chocolates"
+          />
+          <figcaption>THE MOMENT BEFORE THE FIRST PIECE</figcaption>
+        </figure>
       </section>
 
       <section className="thorntons-voice" aria-labelledby="thorntons-voice-title">
