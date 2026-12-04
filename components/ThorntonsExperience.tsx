@@ -212,7 +212,7 @@ export function ThorntonsExperience() {
             <em>behind the familiar name.</em>
           </h2>
           <p className="thorntons-insight-copy">
-            An interpretation of public brand and category material, not a validated consumer insight. The identity, packaging and experience below express this proposed direction.
+            A cocoa mark anchors the identity. It carries across the packaging and into an atelier where visitors can make and personalise chocolate.
           </p>
         </div>
       </section>
