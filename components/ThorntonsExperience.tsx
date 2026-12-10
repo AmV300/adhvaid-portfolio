@@ -36,35 +36,37 @@ export function ThorntonsExperience() {
 
     <article>
       <section className="te-section te-wrap" id="opportunity" aria-labelledby="te-opportunity-title">
+        <h2 id="te-opportunity-title">The strategic opportunity.</h2>
         <div className="te-strategy-grid">
           <div className="te-strategy-copy">
-            <h2 id="te-opportunity-title">The strategic opportunity.</h2>
-            <p>Thorntons has been making confectionery since 1911, with chocolate craft and personalisation woven into its history. In 2021, its 61 remaining owned shops closed as the business shifted away from its high street retail estate.</p>
-            <p>Without those shops, where can people encounter the making behind the familiar name? Whether there is a gap between recognition and contemporary relevance is a hypothesis to test, not a measured consumer perception.</p>
-            <p>Hotel Chocolat’s tasting events show one way the category makes chocolate craft experiential. This proposal explores how Thorntons could make its own heritage relevant through discovering, experiencing and gifting chocolate today.</p>
-            <div className="te-source-links" aria-label="Strategy sources">
-              <a href="https://www.ferrero.com/uk/en/our-brands/thorntons" target="_blank" rel="noreferrer">Ferrero brand history ↗</a>
-              <a href="https://find-and-update.company-information.service.gov.uk/company/00174706/filing-history/MzM0MTI4NTU3MWFkaXF6a2N4/document#page=4" target="_blank" rel="noreferrer">Thorntons Limited accounts, 2021 ↗</a>
-              <a href="https://www.hotelchocolat.com/uk/i/in-store-events.html" target="_blank" rel="noreferrer">Hotel Chocolat events ↗</a>
-            </div>
+            <p>Thorntons has over a century of chocolate-making and personalisation in its history. Its 61 remaining owned shops closed in 2021, shifting how people encounter the brand beyond the high street.</p>
+            <p>Hotel Chocolat’s tasting events show how the category can make craft something people actively experience. Whether Thorntons has a gap between recognition and contemporary relevance is a hypothesis to test.</p>
+            <details className="te-sources">
+              <summary>Brand and category references ↗</summary>
+              <div className="te-source-links" aria-label="Strategy sources">
+                <a href="https://www.ferrero.com/uk/en/our-brands/thorntons" target="_blank" rel="noreferrer">Ferrero brand history ↗</a>
+                <a href="https://find-and-update.company-information.service.gov.uk/company/00174706/filing-history/MzM0MTI4NTU3MWFkaXF6a2N4/document#page=4" target="_blank" rel="noreferrer">Thorntons Limited accounts, 2021 ↗</a>
+                <a href="https://www.hotelchocolat.com/uk/i/in-store-events.html" target="_blank" rel="noreferrer">Hotel Chocolat events ↗</a>
+              </div>
+            </details>
           </div>
           <aside className="te-hypothesis" aria-label="Strategic hypothesis">
             <p className="te-eyebrow">The hypothesis</p>
-            <p>Make the craft behind a familiar name easier to discover, experience and give.</p>
-            <span>A proposed direction to test through gifting first.</span>
+            <p>Could making its craft more tangible give people a stronger reason to choose Thorntons?</p>
+            <span>Explore the idea through discovering, experiencing and gifting chocolate today.</span>
           </aside>
         </div>
         <div className="te-opportunity-grid">
-          <div><p className="te-eyebrow">The first opportunity</p><h3>A gift that feels considered.</h3><p>You want to thank a host. You know they love chocolate, but a standard box feels impersonal. A specialist helps you choose flavours they might enjoy, add a message and finish a gift that feels chosen for them.</p></div>
+          <div><p className="te-eyebrow">The first opportunity</p><h3>A gift that feels considered.</h3><p>Imagine someone buying chocolates to thank a host. The purchase may be simple, but the gift needs to feel thoughtful.</p><p>Thorntons could offer the reassurance of a familiar name, with the personal touch of a specialist chocolatier.</p></div>
           <div className="te-shift" aria-label="Proposed strategic shift"><div><span>From</span><strong>Familiar heritage</strong></div><span className="te-shift-arrow" aria-hidden="true">↓</span><div><span>Towards</span><strong>Contemporary craft</strong></div></div>
         </div>
-        <p className="te-priority">Start with gifting. Test the value of personalisation before pursuing a wider premium repositioning.</p>
+        <p className="te-priority"><strong>Start with gifting.</strong><span>Test the value of personalisation before pursuing a wider premium repositioning.</span></p>
       </section>
 
       <section className="te-section te-wrap" id="identity" aria-labelledby="te-identity-title">
         <div className="te-identity-grid">
           <div><h2 id="te-identity-title">The identity.</h2><h3>Retaining the familiar. Making the craft visible.</h3><p>The cocoa mark becomes a signature of craft, expressed through the materials, finishes and products that define the brand.</p></div>
-          <div className="te-lockup" aria-label="Thorntons identity lockup, established 1911"><Image src={`${root}wordmark-cocoa.png`} width={1863} height={903} alt="Thorntons handwritten wordmark" /><Image src={`${root}emblem-cocoa.png`} width={407} height={498} alt="Cocoa pod emblem" /><span>Est. 1911</span></div>
+          <div className="te-lockup" aria-label="Thorntons identity lockup, established 1911"><Image src={`${root}emblem-cocoa.png`} width={407} height={498} alt="Cocoa pod emblem" /><Image src={`${root}wordmark-cocoa.png`} width={1863} height={903} alt="Thorntons handwritten wordmark" /><span>Est. 1911</span></div>
         </div>
         <h3 className="te-gallery-heading">One identity, different expressions.</h3>
         <div className="te-three-grid te-applications">{applications.map(([src,label,alt]) => <figure key={label}><Image src={`${root}${src}`} width={1254} height={1254} alt={alt} /><figcaption>{label}</figcaption></figure>)}</div>
