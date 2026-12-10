@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import { SiteHeader } from "@/components/SiteHeader";
-import { CaseStudyContact } from "@/components/CaseStudyContact";
 
 const root = "/images/thorntons/";
 const applications = [
@@ -88,7 +87,20 @@ export function ThorntonsExperience() {
         <div className="te-three-grid te-next-steps"><div><span>01</span><h3>Introduce</h3><p>Pilot personalised gifting with a focused product and service offer.</p></div><div><span>02</span><h3>Learn</h3><p>Measure consideration, conversion and willingness to pay against the current offer.</p></div><div><span>03</span><h3>Expand</h3><p>Explore the Atelier and wider range only if the pilot shows value.</p></div></div>
       </section>
     </article>
-    <nav className="te-end-nav te-wrap" aria-label="More work"><Link href="/#investigations">All work <span aria-hidden="true">↗</span></Link><Link href="/work/aldi">Next project: Aldi <span aria-hidden="true">→</span></Link></nav>
-    <CaseStudyContact />
+    <nav className="te-end-nav te-wrap" aria-label="Next project"><Link href="/work/aldi">Next project: Aldi <span aria-hidden="true">→</span></Link></nav>
+    <section className="te-contact" aria-labelledby="te-contact-title">
+      <div className="te-contact-inner te-wrap">
+        <div className="te-contact-copy">
+          <p className="te-contact-eyebrow">Next step</p>
+          <h2 id="te-contact-title">Interested in how I think?</h2>
+          <p>See my experience in the CV, or get in touch to discuss the work.</p>
+        </div>
+        <nav className="te-contact-links" aria-label="Contact and portfolio links">
+          <a href="/documents/adhvaid-resume.pdf" download="Adhvaid Resume.pdf">Download CV (PDF) <span aria-hidden="true">↓</span></a>
+          <a href="mailto:adhvaidmv@gmail.com">Email me <span aria-hidden="true">↗</span></a>
+          <Link href="/#investigations">All work <span aria-hidden="true">↗</span></Link>
+        </nav>
+      </div>
+    </section>
   </main>;
 }
