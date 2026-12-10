@@ -24,11 +24,10 @@ export function ThorntonsExperience() {
   return <main className="thornton-editorial">
     <SiteHeader />
     <section className="te-hero te-wrap" aria-labelledby="te-title">
-      <div className="te-hero-wordmark">
-        <Image src={`${root}wordmark-cocoa.png`} width={1863} height={903} priority alt="Thorntons" />
+      <div className="te-hero-logo">
+        <Image src={`${root}wordmark-emblem-combined.png`} width={644} height={188} priority alt="Thorntons wordmark and cocoa emblem" />
         <h1 id="te-title">Heritage Reimagined.</h1>
       </div>
-      <Image className="te-hero-emblem" src={`${root}emblem-cocoa.png`} width={407} height={498} priority alt="Original Thorntons cocoa pod emblem" />
     </section>
     <div className="te-project-meta te-wrap">
       <p>Independent speculative project · Unaffiliated with Thorntons</p>
@@ -66,7 +65,7 @@ export function ThorntonsExperience() {
       <section className="te-section te-wrap" id="identity" aria-labelledby="te-identity-title">
         <div className="te-identity-grid">
           <div><h2 id="te-identity-title">The identity.</h2><h3>Retaining the familiar. Making the craft visible.</h3><p>The cocoa mark becomes a signature of craft, expressed through the materials, finishes and products that define the brand.</p></div>
-          <div className="te-lockup" aria-label="Thorntons identity lockup, established 1911"><Image src={`${root}emblem-cocoa.png`} width={407} height={498} alt="Cocoa pod emblem" /><Image src={`${root}wordmark-cocoa.png`} width={1863} height={903} alt="Thorntons handwritten wordmark" /><span>Est. 1911</span></div>
+          <div className="te-lockup" aria-label="Thorntons identity lockup, established 1911"><Image src={`${root}wordmark-emblem-combined.png`} width={644} height={188} alt="Thorntons wordmark and cocoa emblem" /><span>Est. 1911</span></div>
         </div>
         <h3 className="te-gallery-heading">One identity, different expressions.</h3>
         <div className="te-three-grid te-applications">{applications.map(([src,label,alt]) => <figure key={label}><Image src={`${root}${src}`} width={1254} height={1254} alt={alt} /><figcaption>{label}</figcaption></figure>)}</div>
