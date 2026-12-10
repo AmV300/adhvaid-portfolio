@@ -89,6 +89,7 @@
 .te-atelier-list { display: grid; gap: 18px; margin-top: 30px; }
 .te-atelier-row { align-items: center; }
 .te-atelier-row img { display: block; width: 100%; height: auto; aspect-ratio: 2.5 / 1; object-fit: cover; }
+.te-atelier-row:nth-child(2) img { aspect-ratio: 2 / 1; object-position: center bottom; }
 .te-atelier-row span, .te-next-steps span { color: var(--te-blue); font-size: 11px; letter-spacing: .12em; }
 .te-atelier-row h3 { margin-top: 4px; font-size: 24px; }
 .te-atelier-row p { max-width: 390px; margin-top: 7px; }
