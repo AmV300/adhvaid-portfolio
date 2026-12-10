@@ -28,20 +28,21 @@
 .te-section { padding-block: 54px; scroll-margin-top: 40px; }
 .te-problem-grid, .te-opportunity-grid, .te-identity-grid, .te-gifting-grid, .te-voice-grid, .te-atelier-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--te-column-gap); }
 .te-problem { padding-bottom: 27px; }
-.te-problem-grid { align-items: start; }
+.te-problem-heading h2 { font-size: 36px; }
+.te-positioning-label { margin-top: 9px; color: rgba(46, 28, 25, .62); font-size: 10px; letter-spacing: .13em; text-transform: uppercase; }
+.te-problem-grid { align-items: start; margin-top: 30px; }
 .te-problem-copy { max-width: 500px; }
-.te-problem-copy h2 { margin-bottom: 24px; font-size: 36px; }
 .te-problem-copy p + p { margin-top: 18px; }
-.te-positioning { padding-top: 5px; }
-.te-positioning-statement { display: flex; flex-direction: column; font-size: clamp(25px, 2.6vw, 31px); line-height: 1.2; letter-spacing: -.02em; }
+.te-positioning { display: flex; align-items: flex-start; justify-content: space-between; gap: 18px; padding-top: 10px; }
+.te-positioning-statement { display: flex; flex-direction: column; flex: none; font-size: clamp(24px, 2.45vw, 29px); line-height: 1.2; letter-spacing: -.02em; }
 .te-positioning-statement span:last-child { color: var(--te-blue); }
-.te-positioning-label { margin-top: 24px; color: rgba(46, 28, 25, .62); font-size: 10px; letter-spacing: .13em; text-transform: uppercase; }
-.te-shop-count { display: flex; align-items: flex-start; gap: 25px; margin-top: 5px; }
-.te-shop-count div { display: flex; flex-direction: column; min-width: 76px; }
-.te-shop-count strong { font-size: 44px; font-weight: 400; line-height: 1.1; letter-spacing: -.04em; }
+.te-shop-count-block { flex: none; }
+.te-shop-count { display: flex; align-items: flex-start; gap: 11px; }
+.te-shop-count div { display: flex; flex-direction: column; }
+.te-shop-count strong { font-size: 38px; font-weight: 400; line-height: 1.1; letter-spacing: -.04em; }
 .te-shop-count div:last-child strong, .te-count-arrow { color: var(--te-blue); }
 .te-shop-count div > span, .te-count-label { color: rgba(46, 28, 25, .66); font-size: 11px; }
-.te-count-arrow { margin-top: 7px; font-size: 27px; line-height: 1; }
+.te-count-arrow { margin-top: 5px; font-size: 24px; line-height: 1; }
 .te-count-label { margin-top: 5px; }
 .te-evidence { display: flex; flex-wrap: wrap; gap: 4px 17px; margin-top: 18px; color: rgba(46, 28, 25, .63); font-size: 10px; }
 .te-evidence a { text-decoration: underline; }
@@ -49,6 +50,7 @@
 .te-solution h2 { font-size: 36px; }
 .te-solution-intro { max-width: 760px; margin-top: 20px; }
 .te-solution-intro p + p { margin-top: 15px; }
+.te-solution-aim { font-style: italic; }
 .te-solution-columns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--te-column-gap); margin-top: 28px; padding-top: 19px; border-top: 1px solid var(--te-rule); }
 .te-solution-columns span { color: rgba(46, 28, 25, .55); font-size: 11px; letter-spacing: .12em; }
 .te-solution-columns h3 { margin-top: 6px; font-size: 22px; }
@@ -119,6 +121,9 @@
 .te-contact-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 26px; padding-top: 24px; color: var(--te-blue); }
 .te-contact-links a { display: inline-flex; min-height: 44px; align-items: center; gap: 8px; border-bottom: 1px solid rgba(24, 45, 72, .4); }
 
+@media (max-width: 900px) {
+  .te-positioning { flex-direction: column; gap: 22px; }
+}
 @media (max-width: 700px) {
   .thornton-editorial .te-wrap { width: min(100% - 36px, 1100px); }
   .te-hero { min-height: 300px; padding-block: 45px 35px; }
@@ -127,9 +132,9 @@
   .te-section { padding-block: 48px; }
   .te-problem-grid, .te-opportunity-grid, .te-identity-grid, .te-gifting-grid, .te-voice-grid, .te-atelier-row { grid-template-columns: 1fr; gap: 20px; }
   .te-problem { padding-bottom: 25px; }
-  .te-problem-copy h2, .te-solution h2 { font-size: 34px; }
+  .te-problem-heading h2, .te-solution h2 { font-size: 34px; }
+  .te-problem-grid { margin-top: 24px; }
   .te-positioning { padding-top: 0; }
-  .te-positioning-label { margin-top: 20px; }
   .te-solution { padding-top: 25px; }
   .te-solution-columns { grid-template-columns: 1fr; gap: 20px; }
   .te-solution-columns p { max-width: 450px; }
