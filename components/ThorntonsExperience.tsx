@@ -34,19 +34,23 @@ export function ThorntonsExperience() {
 
     <article>
       <section className="te-section te-wrap te-problem" id="problem" aria-labelledby="te-problem-title">
+        <div className="te-problem-heading">
+          <h2 id="te-problem-title">The problem.</h2>
+          <p className="te-positioning-label">A positioning challenge</p>
+        </div>
         <div className="te-problem-grid">
           <div className="te-problem-copy">
-            <h2 id="te-problem-title">The problem.</h2>
             <p>Once distinguished by its specialist chocolate shops, Thorntons gradually moved away from its exclusive retail model as it expanded into supermarkets and wider distribution.</p>
             <p>The closure of its remaining owned shops in 2021 marked the end of its own high-street presence, leaving the brand with the challenge of maintaining its distinction as a premium chocolatier.</p>
           </div>
           <aside className="te-positioning" aria-label="Positioning challenge and company-owned shop count">
             <p className="te-positioning-statement"><span>More accessible.</span><span>Less distinctive.</span></p>
-            <p className="te-positioning-label">The positioning challenge</p>
-            <div className="te-shop-count" aria-label="Company-owned shops: 377 in 2010, zero after the 2021 closures">
-              <div><strong>377</strong><span>2010</span></div><span className="te-count-arrow" aria-hidden="true">→</span><div><strong>0</strong><span>2021</span></div>
+            <div className="te-shop-count-block">
+              <div className="te-shop-count" aria-label="Company-owned shops: 377 in 2010, zero after the 2021 closures">
+                <div><strong>377</strong><span>2010</span></div><span className="te-count-arrow" aria-hidden="true">→</span><div><strong>0</strong><span>2021</span></div>
+              </div>
+              <p className="te-count-label">Company-owned shops</p>
             </div>
-            <p className="te-count-label">Company-owned shops</p>
           </aside>
         </div>
         <div className="te-evidence" aria-label="Sources for shop counts">
@@ -59,7 +63,7 @@ export function ThorntonsExperience() {
         <h2 id="te-solution-title">The strategic solution.</h2>
         <div className="te-solution-intro">
           <p>While specialists such as Hotel Chocolat bring craftsmanship to life through products and experiences, Thorntons has its own heritage to build upon.</p>
-          <p>The aim is to restore its distinction as a specialist chocolatier through three areas.</p>
+          <p className="te-solution-aim">The aim is to restore its distinction as a specialist chocolatier through three areas.</p>
         </div>
         <div className="te-solution-columns">
           <div><span>01</span><h3>Identity</h3><p>A refined visual identity that expresses craftsmanship and premium character.</p></div>
