@@ -23,7 +23,7 @@
 .te-hero { min-height: 390px; display: flex; align-items: center; padding-block: 48px 54px; }
 .te-hero-logo { width: min(100%, 620px); margin-inline: auto; }
 .te-hero-logo img { display: block; width: 100%; height: auto; }
-.te-hero h1 { width: 73%; margin-top: 11px; font-size: clamp(21px, 1.85vw, 23px); font-weight: 400; letter-spacing: -.02em; line-height: 1.2; text-align: center; }
+.te-hero h1 { width: 100%; margin-top: 11px; font-size: clamp(21px, 1.85vw, 23px); font-weight: 400; letter-spacing: -.02em; line-height: 1.2; text-align: center; }
 .te-project-meta { padding-block: 0 18px; color: rgba(46, 28, 25, .66); font-size: 11px; text-align: center; }
 .te-section { padding-block: 54px; scroll-margin-top: 40px; }
 .te-strategy-grid, .te-opportunity-grid, .te-identity-grid, .te-gifting-grid, .te-voice-grid, .te-atelier-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--te-column-gap); }
@@ -96,6 +96,9 @@
 .te-next-steps p { max-width: 300px; margin-top: 6px; }
 .te-end-nav { display: flex; justify-content: space-between; gap: 20px; border-top: 1px solid var(--te-rule); padding-block: 20px 40px; color: var(--te-blue); }
 .te-end-nav a { display: inline-flex; min-height: 44px; align-items: center; gap: 8px; }
+.thornton-editorial section[aria-labelledby="case-study-contact-title"] > div { display: block; }
+.thornton-editorial #case-study-contact-title { margin-top: 28px; }
+.thornton-editorial section[aria-labelledby="case-study-contact-title"] > div > div:last-child { margin-top: 16px; padding-top: 0; }
 
 @media (max-width: 700px) {
   .thornton-editorial .te-wrap { width: min(100% - 36px, 1100px); }
