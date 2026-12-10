@@ -155,7 +155,36 @@ export function ThorntonsExperience() {
         </div>
       </section>
 
-      <section
+            <section className="bg-[#F5EFE9] px-6 py-16 text-[#2E1C19] md:px-12 md:py-20" aria-labelledby="thorntons-audience-title">
+        <div className="mx-auto max-w-6xl">
+          <p className="text-sm uppercase tracking-[0.14em] text-[#765D51]">Priority opportunity · A hypothesis to test</p>
+          <div className="mt-5 grid gap-8 md:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] md:gap-16">
+            <h2 id="thorntons-audience-title" className="max-w-2xl font-serif text-4xl leading-[1.08] tracking-tight md:text-6xl">
+              Make the thank-you gift feel chosen, not picked up.
+            </h2>
+            <p className="max-w-xl text-lg leading-relaxed">
+              I would start with someone bringing chocolate to thank a host. The gift needs to feel considered, even when the purchase is simple.
+            </p>
+          </div>
+          <div className="mt-12 grid gap-8 border-t border-[#2E1C19]/25 pt-8 md:grid-cols-3">
+            <div>
+              <h3 className="text-sm uppercase tracking-[0.14em] text-[#765D51]">The choice to change</h3>
+              <p className="mt-3 leading-relaxed">My hypothesis: a familiar box may be easy to buy, but a host gift may send the shopper toward a specialist that makes craft and personalisation more visible. Hotel Chocolat&apos;s in-store experiences show one way the category signals craft.</p>
+            </div>
+            <div>
+              <h3 className="text-sm uppercase tracking-[0.14em] text-[#765D51]">A reason to choose Thorntons</h3>
+              <p className="mt-3 leading-relaxed">Pair the recognisable name with chocolate-making cues, a distinct gifting range and a label the buyer can personalise. Familiarity becomes the reassurance; the finishing touch makes it theirs.</p>
+            </div>
+            <div>
+              <h3 className="text-sm uppercase tracking-[0.14em] text-[#765D51]">The strategic trade-off</h3>
+              <p className="mt-3 leading-relaxed">Lead the first test with gifting, in gift-led retail displays and the online gift journey. Test the value of the personal finish before making a wider premium or pricing claim. Origins and Indulgence support the wider range.</p>
+            </div>
+          </div>
+          <p className="mt-8 max-w-3xl text-sm leading-relaxed text-[#765D51]">The audience, switching behaviour and willingness to pay are proposed assumptions. I would validate them against current packaging before treating this as a proven opportunity.</p>
+        </div>
+      </section>
+
+<section
         ref={positioningRef}
         className="thorntons-positioning"
         aria-labelledby="thorntons-positioning-title"
