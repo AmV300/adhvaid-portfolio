@@ -62,23 +62,14 @@ export function ThorntonsExperience() {
       <section className="te-section te-wrap te-solution" id="solution" aria-labelledby="te-solution-title">
         <h2 id="te-solution-title">The strategic solution.</h2>
         <div className="te-solution-intro">
-          <p>While specialists such as Hotel Chocolat bring craftsmanship to life through products and experiences, Thorntons has its own heritage to build upon.</p>
+          <p>While specialists such as Hotel Chocolat bring craftsmanship to life through products and experiences, Thorntons has its own heritage to build upon. <a className="te-inline-source" href="https://www.hotelchocolat.com/uk/i/in-store-events.html" target="_blank" rel="noreferrer">Hotel Chocolat experiences ↗</a></p>
           <p className="te-solution-aim">The aim is to restore its distinction as a specialist chocolatier through three areas.</p>
         </div>
         <div className="te-solution-columns">
           <div><span>01</span><h3>Identity</h3><p>A refined visual identity that expresses craftsmanship and premium character.</p></div>
-          <div className="te-solution-accent"><span>02</span><h3>Gift Concierge</h3><p>A more thoughtful way to choose and personalise chocolate gifts.</p></div>
+          <div><span>02</span><h3>Gift Concierge</h3><p>A more thoughtful way to choose and personalise chocolate gifts.</p></div>
           <div><span>03</span><h3>Chocolate Atelier</h3><p>An experience that invites consumers to discover and participate in the craft.</p></div>
         </div>
-        <div className="te-evidence"><a href="https://www.hotelchocolat.com/uk/i/in-store-events.html" target="_blank" rel="noreferrer">Hotel Chocolat experiences ↗</a></div>
-      </section>
-
-      <section className="te-section te-wrap te-first-opportunity" id="opportunity" aria-labelledby="te-opportunity-title">
-        <div className="te-opportunity-grid">
-          <div><p className="te-eyebrow" id="te-opportunity-title">The first opportunity</p><h3>A gift that feels considered.</h3><p>Imagine someone buying chocolates to thank a host. The purchase may be simple, but the gift needs to feel thoughtful.</p><p>Thorntons could offer the reassurance of a familiar name, with the personal touch of a specialist chocolatier.</p></div>
-          <div className="te-shift" aria-label="Proposed strategic shift"><div><span>From</span><strong>Familiar heritage</strong></div><span className="te-shift-arrow" aria-hidden="true">↓</span><div><span>Towards</span><strong>Contemporary craft</strong></div></div>
-        </div>
-        <p className="te-priority"><strong>Start with gifting.</strong><span>Test the value of personalisation before pursuing a wider premium repositioning.</span></p>
       </section>
 
       <section className="te-section te-wrap" id="identity" aria-labelledby="te-identity-title">
@@ -88,6 +79,14 @@ export function ThorntonsExperience() {
         </div>
         <h3 className="te-gallery-heading">One identity, different expressions.</h3>
         <div className="te-three-grid te-applications">{applications.map(([src,label,alt]) => <figure key={label}><Image src={`${root}${src}`} width={1254} height={1254} alt={alt} /><figcaption>{label}</figcaption></figure>)}</div>
+      </section>
+
+      <section className="te-section te-wrap te-first-opportunity" id="opportunity" aria-labelledby="te-opportunity-title">
+        <div className="te-opportunity-grid">
+          <div><p className="te-eyebrow" id="te-opportunity-title">The gifting opportunity</p><h3>A gift that feels considered.</h3><p>Imagine someone buying chocolates to thank a host. The purchase may be simple, but the gift needs to feel thoughtful.</p><p>Thorntons could offer the reassurance of a familiar name, with the personal touch of a specialist chocolatier.</p></div>
+          <div className="te-shift" aria-label="Proposed strategic shift"><div><span>From</span><strong>Familiar heritage</strong></div><span className="te-shift-arrow" aria-hidden="true">↓</span><div><span>Towards</span><strong>Contemporary craft</strong></div></div>
+        </div>
+        <p className="te-priority"><strong>Start with gifting.</strong><span>Test the value of personalisation before pursuing a wider premium repositioning.</span></p>
       </section>
 
       <section className="te-section te-wrap" id="packaging" aria-labelledby="te-packaging-title">

@@ -50,12 +50,12 @@
 .te-solution h2 { font-size: 36px; }
 .te-solution-intro { max-width: 760px; margin-top: 20px; }
 .te-solution-intro p + p { margin-top: 15px; }
+.te-inline-source { color: rgba(46, 28, 25, .65); font-size: 11px; text-decoration: underline !important; white-space: nowrap; }
 .te-solution-aim { font-style: italic; }
 .te-solution-columns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--te-column-gap); margin-top: 28px; padding-top: 19px; border-top: 1px solid var(--te-rule); }
 .te-solution-columns span { color: rgba(46, 28, 25, .55); font-size: 11px; letter-spacing: .12em; }
 .te-solution-columns h3 { margin-top: 6px; font-size: 22px; }
 .te-solution-columns p { max-width: 300px; margin-top: 9px; }
-.te-solution-accent span, .te-solution-accent h3 { color: var(--te-blue); }
 .te-first-opportunity { padding-top: 29px; }
 .te-opportunity-grid { align-items: center; }
 .te-opportunity-grid h3 { font-size: clamp(27px, 2.7vw, 34px); letter-spacing: -.015em; }
