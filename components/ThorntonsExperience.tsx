@@ -33,29 +33,45 @@ export function ThorntonsExperience() {
     </div>
 
     <article>
-      <section className="te-section te-wrap" id="opportunity" aria-labelledby="te-opportunity-title">
-        <h2 id="te-opportunity-title">The strategic opportunity.</h2>
-        <div className="te-strategy-grid">
-          <div className="te-strategy-copy">
-            <p>Thorntons has over a century of chocolate-making and personalisation in its history. Its 61 remaining owned shops closed in 2021, shifting how people encounter the brand beyond the high street.</p>
-            <p>Hotel Chocolat’s tasting events show how the category can make craft something people actively experience. Whether Thorntons has a gap between recognition and contemporary relevance is a hypothesis to test.</p>
-            <details className="te-sources">
-              <summary>Brand and category references ↗</summary>
-              <div className="te-source-links" aria-label="Strategy sources">
-                <a href="https://www.ferrero.com/uk/en/our-brands/thorntons" target="_blank" rel="noreferrer">Ferrero brand history ↗</a>
-                <a href="https://find-and-update.company-information.service.gov.uk/company/00174706/filing-history/MzM0MTI4NTU3MWFkaXF6a2N4/document#page=4" target="_blank" rel="noreferrer">Thorntons Limited accounts, 2021 ↗</a>
-                <a href="https://www.hotelchocolat.com/uk/i/in-store-events.html" target="_blank" rel="noreferrer">Hotel Chocolat events ↗</a>
-              </div>
-            </details>
+      <section className="te-section te-wrap te-problem" id="problem" aria-labelledby="te-problem-title">
+        <div className="te-problem-grid">
+          <div className="te-problem-copy">
+            <h2 id="te-problem-title">The problem.</h2>
+            <p>Once distinguished by its specialist chocolate shops, Thorntons gradually moved away from its exclusive retail model as it expanded into supermarkets and wider distribution.</p>
+            <p>The closure of its remaining owned shops in 2021 marked the end of its own high-street presence, leaving the brand with the challenge of maintaining its distinction as a premium chocolatier.</p>
           </div>
-          <aside className="te-hypothesis" aria-label="Strategic hypothesis">
-            <p className="te-eyebrow">The hypothesis</p>
-            <p>Could making its craft more tangible give people a stronger reason to choose Thorntons?</p>
-            <span>Explore the idea through discovering, experiencing and gifting chocolate today.</span>
+          <aside className="te-positioning" aria-label="Positioning challenge and company-owned shop count">
+            <p className="te-positioning-statement"><span>More accessible.</span><span>Less distinctive.</span></p>
+            <p className="te-positioning-label">The positioning challenge</p>
+            <div className="te-shop-count" aria-label="Company-owned shops: 377 in 2010, zero after the 2021 closures">
+              <div><strong>377</strong><span>2010</span></div><span className="te-count-arrow" aria-hidden="true">→</span><div><strong>0</strong><span>2021</span></div>
+            </div>
+            <p className="te-count-label">Company-owned shops</p>
           </aside>
         </div>
+        <div className="te-evidence" aria-label="Sources for shop counts">
+          <a href="https://find-and-update.company-information.service.gov.uk/company/00174706/filing-history/MzAyNTkwNzM0OGFkaXF6a2N4/document#page=9" target="_blank" rel="noreferrer">2010 annual report ↗</a>
+          <a href="https://find-and-update.company-information.service.gov.uk/company/00174706/filing-history/MzM0MTI4NTU3MWFkaXF6a2N4/document#page=4" target="_blank" rel="noreferrer">2021 accounts (61 closures) ↗</a>
+        </div>
+      </section>
+
+      <section className="te-section te-wrap te-solution" id="solution" aria-labelledby="te-solution-title">
+        <h2 id="te-solution-title">The strategic solution.</h2>
+        <div className="te-solution-intro">
+          <p>While specialists such as Hotel Chocolat bring craftsmanship to life through products and experiences, Thorntons has its own heritage to build upon.</p>
+          <p>The aim is to restore its distinction as a specialist chocolatier through three areas.</p>
+        </div>
+        <div className="te-solution-columns">
+          <div><span>01</span><h3>Identity</h3><p>A refined visual identity that expresses craftsmanship and premium character.</p></div>
+          <div className="te-solution-accent"><span>02</span><h3>Gift Concierge</h3><p>A more thoughtful way to choose and personalise chocolate gifts.</p></div>
+          <div><span>03</span><h3>Chocolate Atelier</h3><p>An experience that invites consumers to discover and participate in the craft.</p></div>
+        </div>
+        <div className="te-evidence"><a href="https://www.hotelchocolat.com/uk/i/in-store-events.html" target="_blank" rel="noreferrer">Hotel Chocolat experiences ↗</a></div>
+      </section>
+
+      <section className="te-section te-wrap te-first-opportunity" id="opportunity" aria-labelledby="te-opportunity-title">
         <div className="te-opportunity-grid">
-          <div><p className="te-eyebrow">The first opportunity</p><h3>A gift that feels considered.</h3><p>Imagine someone buying chocolates to thank a host. The purchase may be simple, but the gift needs to feel thoughtful.</p><p>Thorntons could offer the reassurance of a familiar name, with the personal touch of a specialist chocolatier.</p></div>
+          <div><p className="te-eyebrow" id="te-opportunity-title">The first opportunity</p><h3>A gift that feels considered.</h3><p>Imagine someone buying chocolates to thank a host. The purchase may be simple, but the gift needs to feel thoughtful.</p><p>Thorntons could offer the reassurance of a familiar name, with the personal touch of a specialist chocolatier.</p></div>
           <div className="te-shift" aria-label="Proposed strategic shift"><div><span>From</span><strong>Familiar heritage</strong></div><span className="te-shift-arrow" aria-hidden="true">↓</span><div><span>Towards</span><strong>Contemporary craft</strong></div></div>
         </div>
         <p className="te-priority"><strong>Start with gifting.</strong><span>Test the value of personalisation before pursuing a wider premium repositioning.</span></p>
