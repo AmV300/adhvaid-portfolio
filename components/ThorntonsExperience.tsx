@@ -10,9 +10,9 @@ const applications = [
   ["cocoa-stamped.png", "Stamped", "Cocoa mark stamped onto warm paper"],
 ];
 const products = [
-  ["bar-mockup.png", "Origins", "Thorntons Origins concept chocolate bar wrapper"],
-  ["indulgence.jpg", "Indulgence", "A woman savouring a piece of chocolate"],
-  ["box-mockup.png", "Gifting", "Thorntons chocolate gift box held in two hands"],
+  ["packaging-origins.webp", "Origins", "Thorntons Origins chocolate bar on a warm textured surface"],
+  ["packaging-indulgence.webp", "Indulgence", "A woman savouring a piece of chocolate"],
+  ["packaging-gifting.webp", "Gifting", "Ribbon tied Thorntons chocolate gift box"],
 ];
 const atelier = [
   { src: "atelier-discover.png", number: "01", title: "Discover", copy: "Explore cocoa, flavour notes and the ingredients that shape a chocolate’s character.", alt: "Chocolate bar with cocoa and hazelnuts" },
@@ -74,7 +74,7 @@ export function ThorntonsExperience() {
 
       <section className="te-section te-wrap" id="packaging" aria-labelledby="te-packaging-title">
         <h2 id="te-packaging-title">Packaging &amp; gifting.</h2><p className="te-subtitle">One identity. Different expressions of chocolate.</p>
-        <div className="te-three-grid te-products">{products.map(([src,label,alt]) => <figure key={label}><Image src={`${root}${src}`} width={1536} height={1024} alt={alt} /><figcaption>{label}</figcaption></figure>)}</div>
+        <div className="te-three-grid te-products">{products.map(([src,label,alt]) => <figure key={label}><Image src={`${root}${src}`} width={1673} height={940} alt={alt} /><figcaption>{label}</figcaption></figure>)}</div>
         <div className="te-gifting-grid"><Image src={`${root}gift-box-open.png`} width={1672} height={941} alt="Open box of assorted Thorntons concept chocolates" /><div><h3>For someone worth<br />savouring it with.</h3><p>In this proposed gifting experience, a recipient’s favourite flavours guide the selection. A personal message and finishing touches make the box feel made for them.</p></div></div>
         <div className="te-voice-grid"><p>For sharing, or keeping entirely to yourself.</p><p>Dark cocoa, a little crunch, one more piece. The words on the pack invite the same pleasure as opening it.</p></div>
       </section>

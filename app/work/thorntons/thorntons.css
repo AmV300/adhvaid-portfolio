@@ -64,7 +64,8 @@
 .te-three-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; }
 .te-three-grid figure { min-width: 0; }
 .te-three-grid figure img { display: block; width: 100%; object-fit: cover; }
-.te-applications img, .te-products img { aspect-ratio: 1.65 / 1; }
+.te-applications img { aspect-ratio: 1.65 / 1; }
+.te-products img { aspect-ratio: 16 / 9; }
 .te-three-grid.te-applications figure img { object-fit: contain; background-position: center; background-size: cover; }
 .te-applications figure:nth-child(1) img { background-image: url('/images/thorntons/cocoa-embossed.png'); }
 .te-applications figure:nth-child(2) img { background-image: url('/images/thorntons/cocoa-engraved.png'); }
@@ -74,7 +75,6 @@
 
 .te-subtitle { margin-top: 7px; font-size: 14px; }
 .te-products { margin-top: 24px; }
-.te-products figure:first-child img { object-fit: contain; background: #e8dcd1; }
 .te-gifting-grid { align-items: center; margin-top: 48px; }
 .te-gifting-grid img { display: block; width: 100%; height: auto; aspect-ratio: 1.65 / 1; object-fit: cover; }
 .te-gifting-grid h3 { font-size: 25px; letter-spacing: -.015em; }
