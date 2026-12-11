@@ -44,14 +44,8 @@ export function ThorntonsExperience() {
             <p>Thorntons built its name through specialist chocolate shops. Expansion into supermarkets made it more accessible; the closure of its remaining owned shops in 2021 removed its own high-street showcase.</p>
             <p>With those shops gone, how can Thorntons make its chocolate-making expertise visible—and give people a reason to choose it?</p>
           </div>
-          <aside className="te-positioning" aria-label="Positioning challenge and company-owned shop count">
+          <aside className="te-positioning" aria-label="Positioning challenge">
             <p className="te-positioning-statement"><span>Beyond the shops.</span><span>Make craft visible.</span></p>
-            <div className="te-shop-count-block">
-              <div className="te-shop-count" aria-label="Company-owned shops: 377 in 2010, zero after the 2021 closures">
-                <div><strong>377</strong><span>2010</span></div><span className="te-count-arrow" aria-hidden="true">→</span><div><strong>0</strong><span>2021</span></div>
-              </div>
-              <p className="te-count-label">Company-owned shops</p>
-            </div>
           </aside>
         </div>
         <div className="te-evidence" aria-label="Sources for shop counts">
