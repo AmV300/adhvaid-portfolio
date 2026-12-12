@@ -69,7 +69,7 @@ export default function MoveSoftlyCaseStudy() {
         </div>
         <div className="mt-10 grid gap-5 border-t border-[#263B30]/20 pt-5 text-sm sm:grid-cols-3">
           <p><span className="block uppercase tracking-[0.12em] text-[#647067]">Role</span><span className="mt-2 block">Strategy, campaign idea, visual direction</span></p>
-          <p><span className="block uppercase tracking-[0.12em] text-[#647067]">Status</span><span className="mt-2 block">Self initiated concept; audience hypothesis to validate</span></p>
+          <p><span className="block uppercase tracking-[0.12em] text-[#647067]">Status</span><span className="mt-2 block">Self initiated concept; exploratory consumer survey (22 responses)</span></p>
           <p><span className="block uppercase tracking-[0.12em] text-[#647067]">Core thought</span><span className="mt-2 block">Comfort through the day, not just relief at its end</span></p>
         </div>
       </section>
@@ -83,12 +83,27 @@ export default function MoveSoftlyCaseStudy() {
               <p>Working in footwear retail, I saw customers drawn to style. I also noticed a smaller group looking for something they could wear for hours without thinking about their feet.</p>
               <p>That observation led to a question: why does taking shoes off at the end of a long day so often feel like the first moment of comfort?</p>
             </div>
-            <p className="mt-8 border-l-2 border-[#8F9F7A] pl-5 text-sm leading-relaxed text-[#647067]">This is a starting observation from retail experience, not a measured consumer insight. Research would test how widely people share it.</p>
+            <p className="mt-8 border-l-2 border-[#8F9F7A] pl-5 text-sm leading-relaxed text-[#647067]">I followed that observation with a short online survey about everyday shoe purchases and the experience of wearing them through the day.</p>
           </div>
         </div>
       </section>
 
       <section className="mx-auto grid max-w-7xl gap-10 px-6 py-20 md:px-10 md:py-28 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
+        <p className="text-sm uppercase tracking-[0.16em] text-[#647067]">Consumer research</p>
+        <div>
+          <h2 className="font-display max-w-4xl text-[clamp(2.8rem,5.5vw,5.5rem)] leading-[0.98] tracking-[-0.06em]">Comfort mattered before the shoes came off.</h2>
+          <p className="mt-8 max-w-2xl text-lg leading-relaxed text-[#4D5D52]">I collected 22 responses from people living in India, the UK and Canada. I asked about their most recent everyday shoe purchase, daily wear and the feeling of taking shoes off after a long day.</p>
+          <div className="mt-12 grid gap-8 border-t border-[#263B30]/20 pt-7 sm:grid-cols-3">
+            <div><p className="font-display text-5xl tracking-[-0.06em]">15/22</p><p className="mt-3 leading-relaxed text-[#4D5D52]">chose comfort as the one factor that mattered most in their last everyday shoe purchase.</p></div>
+            <div><p className="font-display text-5xl tracking-[-0.06em]">18/22</p><p className="mt-3 leading-relaxed text-[#4D5D52]">felt at least some relief when removing their shoes after a long day.</p></div>
+            <div><p className="font-display text-5xl tracking-[-0.06em]">11/22</p><p className="mt-3 leading-relaxed text-[#4D5D52]">said finding shoes that meet both their style and comfort needs was somewhat or very difficult.</p></div>
+          </div>
+          <p className="mt-10 max-w-2xl text-lg leading-relaxed text-[#4D5D52]">When asked to choose between five brand promises, 9 of 22 picked “Comfort that doesn&apos;t clock out” — the most selected option. That gave the line an early signal, without treating it as a proven campaign claim.</p>
+          <p className="mt-6 border-l-2 border-[#8F9F7A] pl-5 text-sm leading-relaxed text-[#647067]">This small online sample is directional. It does not represent all footwear buyers or establish how a real shoe would perform.</p>
+        </div>
+      </section>
+
+      <section className="border-t border-[#263B30]/15 mx-auto grid max-w-7xl gap-10 px-6 py-20 md:px-10 md:py-28 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
         <p className="text-sm uppercase tracking-[0.16em] text-[#647067]">The strategic shift</p>
         <div>
           <p className="text-lg text-[#647067]">From: finally comfortable when the day is over.</p>
@@ -163,11 +178,11 @@ export default function MoveSoftlyCaseStudy() {
       </section>
 
       <section className="mx-auto grid max-w-7xl gap-10 px-6 py-20 md:px-10 md:py-28 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
-        <p className="text-sm uppercase tracking-[0.16em] text-[#647067]">What I would test</p>
+        <p className="text-sm uppercase tracking-[0.16em] text-[#647067]">What remains to prove</p>
         <div>
-          <h2 className="font-display text-[clamp(2.8rem,5.5vw,5.5rem)] leading-[0.98] tracking-[-0.06em]">Does the promise match real life?</h2>
-          <p className="mt-8 max-w-2xl text-lg leading-relaxed text-[#4D5D52]">The retail observation gave this concept its starting point. Before a real launch, I would test when people notice their shoes during the day, how they weigh style against comfort, and whether the campaign makes them believe a shoe could deliver both.</p>
-          <p className="mt-7 max-w-2xl text-lg leading-relaxed text-[#4D5D52]">That feedback would sharpen the audience, wording and product proof. The images show a proposed visual system; the audience and product claims remain unvalidated.</p>
+          <h2 className="font-display text-[clamp(2.8rem,5.5vw,5.5rem)] leading-[0.98] tracking-[-0.06em]">Can the product deliver the promise?</h2>
+          <p className="mt-8 max-w-2xl text-lg leading-relaxed text-[#4D5D52]">The survey supports the tension behind this concept and gives the line an early preference signal. It does not show whether a real shoe stays comfortable through a full day or whether the campaign changes what people choose.</p>
+          <p className="mt-7 max-w-2xl text-lg leading-relaxed text-[#4D5D52]">Before a launch, I would test the campaign with the intended audience and validate comfort through a full day of wear. The images show the proposed visual system, while product performance and campaign effectiveness remain to be proven.</p>
         </div>
       </section>
 
