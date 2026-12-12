@@ -1,5 +1,12 @@
 import Link from "next/link";
-import Image from "next/image";
+import Image, { type StaticImageData } from "next/image";
+import campaignHero from "@/src/assets/move-softly/campaign-hero.webp";
+import morningReading from "@/src/assets/move-softly/morning-reading.webp";
+import urbanRush from "@/src/assets/move-softly/urban-rush.webp";
+import platformWalk from "@/src/assets/move-softly/platform-walk.webp";
+import emailHero from "@/src/assets/move-softly/email-hero.webp";
+import socialFrame from "@/src/assets/move-softly/social-frame.webp";
+import undergroundPoster from "@/src/assets/move-softly/underground-poster.webp";
 import type { Metadata } from "next";
 import { SiteHeader } from "@/components/SiteHeader";
 import { CaseStudyContact } from "@/components/CaseStudyContact";
@@ -12,10 +19,10 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", images: ["/work/move-softly/opengraph-image"] },
 };
 
-function CampaignImage({ src, alt, width, height, sizes = "(max-width: 1024px) 100vw, 70vw", priority = false }: { src: string; alt: string; width: number; height: number; sizes?: string; priority?: boolean }) {
+function CampaignImage({ src, alt, sizes = "(max-width: 1024px) 100vw, 70vw", priority = false }: { src: StaticImageData; alt: string; sizes?: string; priority?: boolean }) {
   return (
     <figure className="min-w-0 overflow-hidden bg-[#E2E5D8]">
-      <Image src={src} alt={alt} width={width} height={height} sizes={sizes} priority={priority} className="block h-auto w-full" />
+      <Image src={src} alt={alt} sizes={sizes} priority={priority} className="block h-auto w-full" />
     </figure>
   );
 }
@@ -25,21 +32,21 @@ const moments = [
     time: "Morning",
     title: "Before the rush",
     copy: "A brief pause with a book and coffee before the day picks up. The footwear is already part of his everyday routine, without asking for attention.",
-    image: "/images/move-softly/morning-reading.webp",
+    image: morningReading,
     alt: "The male protagonist reads outside with coffee, wearing cream and olive shoes before heading into the city.",
   },
   {
     time: "Afternoon",
     title: "Into the rush",
     copy: "Now he is moving with the crowd. The same clothes and shoes carry him up the steps as the pace of the day changes.",
-    image: "/images/move-softly/urban-rush.webp",
+    image: urbanRush,
     alt: "The same protagonist climbs busy city steps in the cream and olive shoes.",
   },
   {
     time: "Later",
     title: "Still moving",
     copy: "Further along, he walks through a quieter stretch of the city in the same pair. The promise is continuity, without a dramatic moment of relief.",
-    image: "/images/move-softly/platform-walk.webp",
+    image: platformWalk,
     alt: "The protagonist continues along a sunlit station walkway in the same cream and olive shoes.",
   },
 ];
@@ -58,7 +65,7 @@ export default function MoveSoftlyCaseStudy() {
           <p className="max-w-md text-xl leading-snug tracking-[-0.025em] md:text-2xl">Good enough to choose for its look. Comfortable enough to forget you&apos;re wearing it.</p>
         </div>
         <div className="mt-12 md:mt-16">
-          <CampaignImage src="/images/move-softly/campaign-hero.webp" alt="The two Move Softly protagonists walk through the city in coordinated cream and olive footwear." width={1774} height={887} sizes="(max-width: 1280px) 100vw, 1280px" priority />
+          <CampaignImage src={campaignHero} alt="The two Move Softly protagonists walk through the city in coordinated cream and olive footwear." sizes="(max-width: 1280px) 100vw, 1280px" priority />
         </div>
         <div className="mt-10 grid gap-5 border-t border-[#263B30]/20 pt-5 text-sm sm:grid-cols-3">
           <p><span className="block uppercase tracking-[0.12em] text-[#647067]">Role</span><span className="mt-2 block">Strategy, campaign idea, visual direction</span></p>
@@ -123,7 +130,7 @@ export default function MoveSoftlyCaseStudy() {
                 <h3 className="font-display mt-4 text-3xl tracking-[-0.05em] md:text-4xl">{moment.title}</h3>
                 <p className="mt-5 max-w-sm leading-relaxed text-[#4D5D52]">{moment.copy}</p>
               </div>
-              <CampaignImage src={moment.image} alt={moment.alt} width={1672} height={941} />
+              <CampaignImage src={moment.image} alt={moment.alt} />
             </article>
           ))}
         </div>
@@ -140,16 +147,16 @@ export default function MoveSoftlyCaseStudy() {
           </div>
           <div className="mt-14 grid gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:items-start lg:gap-14">
             <div>
-              <CampaignImage src="/images/move-softly/email-hero.webp" alt="Move Softly email campaign visual with a woman walking in cream and olive shoes and the line Comfort that doesn't clock out." width={1672} height={941} sizes="(max-width: 1024px) 100vw, 720px" />
+              <CampaignImage src={emailHero} alt="Move Softly email campaign visual with a woman walking in cream and olive shoes and the line Comfort that doesn't clock out." sizes="(max-width: 1024px) 100vw, 720px" />
               <p className="mt-4 max-w-xl text-sm leading-relaxed text-[#647067]">A first impression that makes the footwear desirable before explaining the comfort promise.</p>
             </div>
             <div className="max-w-lg lg:ml-auto">
-              <CampaignImage src="/images/move-softly/social-frame.webp" alt="The male protagonist walks through a busy station in the cream and olive shoes." width={1122} height={1402} sizes="(max-width: 1024px) 100vw, 520px" />
+              <CampaignImage src={socialFrame} alt="The male protagonist walks through a busy station in the cream and olive shoes." sizes="(max-width: 1024px) 100vw, 520px" />
               <p className="mt-4 max-w-md text-sm leading-relaxed text-[#647067]">A closer expression that feels like a still from the same campaign.</p>
             </div>
           </div>
           <div className="mt-14 border-t border-[#263B30]/20 pt-10">
-            <CampaignImage src="/images/move-softly/underground-poster.webp" alt="A Move Softly advertisement on a London Underground platform showing the female protagonist and the line Comfort that doesn't clock out." width={1536} height={1024} sizes="(max-width: 1280px) 100vw, 1280px" />
+            <CampaignImage src={undergroundPoster} alt="A Move Softly advertisement on a London Underground platform showing the female protagonist and the line Comfort that doesn't clock out." sizes="(max-width: 1280px) 100vw, 1280px" />
             <p className="mt-4 max-w-xl text-sm leading-relaxed text-[#647067]">The message appears where people are already moving through a long day.</p>
           </div>
         </div>
