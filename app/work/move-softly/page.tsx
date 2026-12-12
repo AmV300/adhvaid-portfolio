@@ -74,27 +74,33 @@ export default function MoveSoftlyCaseStudy() {
         </div>
       </section>
 
-      <section className="border-y border-[#263B30]/15 bg-[#EAE8DB] px-6 py-20 md:px-10 md:py-28">
-        <div className="mx-auto grid max-w-7xl gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
-          <p className="text-sm uppercase tracking-[0.16em] text-[#647067]">Where the idea began</p>
+      <section id="where-the-idea-began" aria-labelledby="move-idea-title" className="scroll-mt-16 border-y border-[#263B30]/15 bg-[#EAE8DB] px-6 py-12 md:px-10 md:py-16">
+        <div className="mx-auto grid max-w-7xl items-start gap-7 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
           <div>
-            <h2 className="font-display max-w-4xl text-[clamp(2.8rem,5.5vw,5.5rem)] leading-[0.98] tracking-[-0.06em]">The best shoes let you get on with your day.</h2>
-            <div className="mt-10 grid gap-6 text-lg leading-relaxed text-[#4D5D52] md:grid-cols-2">
-              <p>Working in footwear retail, I saw customers drawn to style. I also noticed a smaller group looking for something they could wear for hours without thinking about their feet.</p>
-              <p>That observation led to a question: why does taking shoes off at the end of a long day so often feel like the first moment of comfort?</p>
-            </div>
-            <p className="mt-8 border-l-2 border-[#8F9F7A] pl-5 text-sm leading-relaxed text-[#647067]">In an online convenience survey, 68% chose comfort as the deciding factor in their last everyday shoe purchase, 82% felt relief taking shoes off after a long day, and 50% found it difficult to meet both their style and comfort needs.</p>
+            <p className="text-sm uppercase tracking-[0.16em] text-[#647067]">Where the idea began</p>
+            <h2 id="move-idea-title" className="font-display mt-3 max-w-[15ch] text-[clamp(2.4rem,4.4vw,4.25rem)] leading-[0.99] tracking-[-0.06em]">The best shoes let you get on with your day.</h2>
+          </div>
+          <div className="max-w-2xl space-y-4 text-lg leading-relaxed text-[#4D5D52]">
+            <p>Working in footwear retail, I saw customers drawn to style. I also noticed a smaller group looking for something they could wear for hours without thinking about their feet.</p>
+            <p>That observation led to a question: why does taking shoes off at the end of a long day so often feel like the first moment of comfort?</p>
+            <p className="border-l-2 border-[#8F9F7A] pl-4 text-sm leading-relaxed text-[#647067]">In an online convenience survey, 68% chose comfort as the deciding factor in their last everyday shoe purchase, 82% felt relief taking shoes off after a long day, and 50% found it difficult to meet both their style and comfort needs.</p>
           </div>
         </div>
       </section>
 
-      <section className="mx-auto grid max-w-7xl gap-10 px-6 py-20 md:px-10 md:py-28 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
+      <section id="the-strategic-shift" aria-labelledby="move-shift-title" className="mx-auto max-w-7xl scroll-mt-16 px-6 py-12 md:px-10 md:py-16">
         <p className="text-sm uppercase tracking-[0.16em] text-[#647067]">The strategic shift</p>
-        <div>
-          <p className="text-lg text-[#647067]">From: finally comfortable when the day is over.</p>
-          <h2 className="font-display mt-6 max-w-4xl text-[clamp(3rem,6.5vw,6.5rem)] leading-[0.92] tracking-[-0.07em]">To: comfort that doesn&apos;t clock out.</h2>
-          <p className="mt-5 text-sm leading-relaxed text-[#647067]">In the consumer survey, 41% selected this line—the highest share.</p>
-          <p className="mt-8 max-w-2xl text-lg leading-relaxed text-[#4D5D52]">Move Softly makes all day comfort visible through the ordinary pace of life. The shoe needs to be desirable on sight; its quiet reliability becomes clear as the same pair stays with someone from morning to evening.</p>
+        <div className="mt-5 grid items-start gap-6 lg:grid-cols-[0.9fr_1.1fr] lg:gap-16">
+          <div className="border-t border-[#263B30]/20 pt-4">
+            <p className="text-sm uppercase tracking-[0.14em] text-[#647067]">From</p>
+            <p className="font-display mt-2 max-w-[17ch] text-[clamp(1.8rem,3.1vw,2.6rem)] leading-[1.06] tracking-[-0.045em] text-[#4D5D52]">Relief at the end of the day.</p>
+          </div>
+          <div className="border-t-2 border-[#8F9F7A] pt-4">
+            <p className="text-sm uppercase tracking-[0.14em] text-[#647067]">To</p>
+            <h2 id="move-shift-title" className="font-display mt-2 max-w-[16ch] text-[clamp(2.55rem,5.2vw,5rem)] leading-[0.94] tracking-[-0.065em]">Comfort that doesn&apos;t clock out.</h2>
+            <p className="mt-4 max-w-xl text-lg leading-relaxed text-[#4D5D52]">Move Softly makes all day comfort visible through the ordinary pace of life. The shoe needs to be desirable on sight; its quiet reliability becomes clear as the same pair stays with someone from morning to evening.</p>
+            <p className="mt-3 text-sm leading-relaxed text-[#647067]">In the consumer survey, 41% selected this line, the highest share.</p>
+          </div>
         </div>
       </section>
 
