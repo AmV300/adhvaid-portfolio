@@ -2,120 +2,67 @@ import Image from "next/image";
 import Link from "next/link";
 import { SiteHeader } from "@/components/SiteHeader";
 
-const root = "/images/thorntons/";
-const applications = [
-  ["cocoa-embossed.png", "Embossed", "Cocoa mark embossed into ivory packaging"],
-  ["cocoa-engraved.png", "Engraved", "Cocoa mark engraved into a dark cocoa surface"],
-  ["cocoa-stamped.png", "Stamped", "Cocoa mark stamped onto warm paper"],
-];
-const products = [
-  ["packaging-origins.webp", "Origins", "Thorntons Origins chocolate bar on a warm textured surface"],
-  ["packaging-indulgence.webp", "Indulgence", "A woman savouring a piece of chocolate"],
-  ["packaging-gifting.webp", "Gifting", "Ribbon tied Thorntons chocolate gift box"],
-];
-const atelier = [
-  { src: "atelier-discover.png", number: "01", title: "Discover", copy: "Explore cocoa, flavour notes and the ingredients that shape a chocolate’s character.", alt: "Chocolate bar with cocoa and hazelnuts" },
-  { src: "atelier-temper.png", number: "02", title: "Make", copy: "Work with a chocolatier to see how tempering, texture and finishing come together.", alt: "Chocolatier tempering chocolate on a marble surface" },
-  { src: "atelier-finish.png", number: "03", title: "Personalise", copy: "Choose the finishing touches, then make the label and message your own.", alt: "Hands holding a ribbon-tied Thorntons gift box" },
-];
-
 export function ThorntonsExperience() {
-  return <main className="thornton-editorial">
-    <SiteHeader />
-    <section className="te-hero te-wrap" aria-labelledby="te-title">
-      <div className="te-hero-logo">
-        <Image src={`${root}wordmark-emblem-combined.png`} width={644} height={188} priority alt="Thorntons wordmark and cocoa emblem" />
-        <h1 id="te-title">Heritage Reimagined.</h1>
-        <p className="te-hero-intro">Rebuilding a British chocolate brand’s specialist appeal through identity, personalised gifting and hands-on experiences.</p>
+  return (
+    <main className="thornton-feature">
+      <SiteHeader />
+      <header className="masthead">
+      <div className="hero shell">
+      <div className="hero-copy">
+      <Image className="wordmark" src="/images/thorntons/wordmark-emblem-combined.png" alt="Thorntons wordmark with cocoa emblem" width={644} height={188} sizes="(max-width: 760px) 175px, 265px" />
+      <p className="label">Brand repositioning · Gifting</p>
+      <h1>Heritage<br />reimagined.</h1>
+      <p className="lead">Making Thorntons’ chocolate craft visible again, starting with a gift that feels chosen for someone.</p>
+      <p className="hero-meta">Independent concept · Unaffiliated with Thorntons</p>
       </div>
-    </section>
-    <div className="te-project-meta te-wrap">
-      <p>Independent speculative project · Unaffiliated with Thorntons</p>
-    </div>
-
-    <article>
-      <section className="te-section te-wrap te-problem" id="problem" aria-labelledby="te-problem-title">
-        <div className="te-problem-heading">
-          <h2 id="te-problem-title">The problem.</h2>
-          <p className="te-positioning-label">A positioning challenge</p>
-        </div>
-        <div className="te-problem-grid">
-          <div className="te-problem-copy">
-            <p>Thorntons built its name through specialist chocolate shops. Expansion into supermarkets made it more accessible; the closure of its remaining owned shops in 2021 removed its own high-street showcase.</p>
-            <p>With those shops gone, how can Thorntons make its chocolate-making expertise visible—and give people a reason to choose it?</p>
-          </div>
-          <aside className="te-positioning" aria-label="Positioning challenge">
-            <p className="te-positioning-statement"><span>Beyond the shops.</span><span>Make craft visible.</span></p>
-          </aside>
-        </div>
-        <div className="te-evidence" aria-label="Sources for shop counts">
-          <a href="https://find-and-update.company-information.service.gov.uk/company/00174706/filing-history/MzAyNTkwNzM0OGFkaXF6a2N4/document#page=9" target="_blank" rel="noreferrer">2010 annual report ↗</a>
-          <a href="https://find-and-update.company-information.service.gov.uk/company/00174706/filing-history/MzM0MTI4NTU3MWFkaXF6a2N4/document#page=4" target="_blank" rel="noreferrer">2021 accounts (61 closures) ↗</a>
-        </div>
+      <figure className="hero-photo"><Image src="/images/thorntons/packaging-gifting.webp" alt="A Thorntons concept gift box tied with brown ribbon" width={1673} height={940} sizes="(max-width: 760px) 92vw, 600px" preload /></figure>
+      </div></header>
+      <article>
+      <section className="setup shell" id="problem" aria-labelledby="setup">
+      <span id="opportunity" />
+      <div className="setup-inner"><div><p className="label">The opportunity</p><h2 id="setup">Make craft visible again.</h2></div>
+      <div className="lead"><p>When Thorntons closed its remaining own shops, it lost a place where people could see what made it a chocolate specialist.</p><p>I’d start with the host gift. Thorntons already personalises chocolate; could making those options easier to see and choose give people a reason to pick it?</p>
+      <div className="evidence" aria-label="Sources for shop counts">
+      <a href="https://find-and-update.company-information.service.gov.uk/company/00174706/filing-history/MzAyNTkwNzM0OGFkaXF6a2N4/document#page=9">2010 annual report</a>
+      <a href="https://find-and-update.company-information.service.gov.uk/company/00174706/filing-history/MzM0MTI4NTU3MWFkaXF6a2N4/document#page=4">2021 accounts</a>
+      </div></div></div>
+      <nav className="jump" id="solution" aria-label="Case chapters"><a href="#identity"><span>01</span>Identity</a><a href="#packaging"><span>02</span>Gift Concierge</a><a href="#atelier"><span>03</span>Chocolate Atelier</a></nav>
       </section>
-
-      <section className="te-section te-wrap te-first-opportunity" id="opportunity" aria-labelledby="te-opportunity-title">
-        <div className="te-opportunity-grid">
-          <div><h2 id="te-opportunity-title">The gifting opportunity.</h2><h3>A gift that feels considered.</h3><p>Imagine buying chocolates to thank a host. A familiar box is easy to choose; a selection shaped around their tastes feels more considered.</p><p>This is the opportunity: combine Thorntons’ familiarity with expert guidance and a personal touch.</p></div>
-          <div className="te-shift" aria-label="Proposed strategic shift"><div><span>From</span><strong>A familiar gift</strong></div><span className="te-shift-arrow" aria-hidden="true">↓</span><div><span>Towards</span><strong>A gift chosen for them</strong></div></div>
-        </div>
-        <p className="te-priority"><strong>Start with gifting.</strong><span>Test whether personalisation gives people a stronger reason to choose Thorntons.</span></p>
-      </section>
-
-      <section className="te-section te-wrap te-solution" id="solution" aria-labelledby="te-solution-title">
-        <h2 id="te-solution-title">The strategic solution.</h2>
-        <div className="te-solution-intro">
-          <p>Make the craft recognisable, useful when choosing a gift, and something people can experience themselves.</p>
-        </div>
-        <div className="te-solution-columns">
-          <div><span>01</span><h3>Identity</h3><p>Make the craft recognisable.</p></div>
-          <div><span>02</span><h3>Gift Concierge</h3><p>Make the gift feel chosen for them.</p></div>
-          <div><span>03</span><h3>Chocolate Atelier</h3><p>Let people experience the craft themselves.</p></div>
-        </div>
-      </section>
-
-      <section className="te-section te-wrap" id="identity" aria-labelledby="te-identity-title">
-        <div className="te-identity-grid">
-          <div><h2 id="te-identity-title">The identity.</h2><h3>Make the craft recognisable.</h3><p>The familiar script keeps the connection to Thorntons. A cocoa emblem adds a signature of craft across packaging, finishes and chocolate.</p></div>
-          <div className="te-lockup" aria-label="Thorntons identity lockup, established 1911"><Image src={`${root}wordmark-emblem-combined.png`} width={644} height={188} alt="Thorntons wordmark and cocoa emblem" /><span>Est. 1911</span></div>
-        </div>
-        <h3 className="te-gallery-heading">One identity, different expressions.</h3>
-        <div className="te-three-grid te-applications">{applications.map(([src,label,alt]) => <figure key={label}><Image src={`${root}${src}`} width={1254} height={1254} alt={alt} /><figcaption>{label}</figcaption></figure>)}</div>
-        <h3 className="te-gallery-heading">The identity in use.</h3>
-        <p className="te-subtitle">Concept packaging and imagery, from cocoa origins to the pleasure of giving.</p>
-        <div className="te-three-grid te-products">{products.map(([src,label,alt]) => <figure key={label}><Image src={`${root}${src}`} width={1673} height={940} alt={alt} /><figcaption>{label}</figcaption></figure>)}</div>
-      </section>
-
-      <section className="te-section te-wrap" id="packaging" aria-labelledby="te-packaging-title">
-        <h2 id="te-packaging-title">The Gift Concierge.</h2><h3 className="te-purpose">Make the gift feel chosen for them.</h3><p className="te-intro">A proposed online guide that recommends a chocolate selection around the recipient’s tastes and the occasion.</p>
-        <div className="te-gifting-grid"><Image src={`${root}gift-box-open.png`} width={1672} height={941} alt="Open box of assorted Thorntons concept chocolates" /><div><ol className="te-concierge-steps"><li><h3>Tell us who it’s for.</h3><p>Choose the occasion and their favourite flavours.</p></li><li><h3>Find their selection.</h3><p>Thorntons recommends a mix, with room to swap pieces.</p></li><li><h3>Make it personal.</h3><p>Add a message and choose the finishing touches.</p></li></ol></div></div>
-        <p className="te-priority"><strong>A thank-you for a dark-chocolate lover.</strong><span>A cocoa-rich selection, their favourite crunch, and a note from you.</span></p>
-      </section>
-
-      <section className="te-section te-wrap" id="atelier" aria-labelledby="te-atelier-title">
-        <h2 id="te-atelier-title">The Chocolate Atelier.</h2><h3 className="te-purpose">Experience the craft yourself.</h3><p className="te-intro">A proposed bookable pop-up workshop in a partner venue: discover chocolate, make it with a chocolatier, and take home a personalised gift.</p>
-        <div className="te-atelier-list">{atelier.map(item => <div className="te-atelier-row" key={item.number}><Image src={`${root}${item.src}`} width={1536} height={1024} alt={item.alt} /><div><span>{item.number}</span><h3>{item.title}</h3><p>{item.copy}</p></div></div>)}</div>
-      </section>
-
-      <section className="te-section te-wrap te-conclusion" id="way-forward" aria-labelledby="te-conclusion-title">
-        <h2 id="te-conclusion-title">The way forward.</h2><p className="te-intro">Start with the Gift Concierge and its refreshed packaging. Use what people choose—and what they are willing to pay—to decide what comes next.</p>
-        <div className="te-three-grid te-next-steps"><div><span>01</span><h3>Introduce</h3><p>Pilot the online guide with a small gifting range.</p></div><div><span>02</span><h3>Learn</h3><p>Measure consideration, conversion and willingness to pay against the current offer.</p></div><div><span>03</span><h3>Expand</h3><p>Trial an Atelier pop-up only if the gifting pilot shows value.</p></div></div>
-      </section>
-    </article>
-    <nav className="te-end-nav te-wrap" aria-label="Next project"><Link href="/work/aldi">Next project: Aldi <span aria-hidden="true">→</span></Link></nav>
-    <section className="te-contact" aria-labelledby="te-contact-title">
-      <div className="te-contact-inner te-wrap">
-        <div className="te-contact-copy">
-          <p className="te-contact-eyebrow">Next step</p>
-          <h2 id="te-contact-title">Interested in how I think?</h2>
-          <p>See my experience in the CV, or get in touch to discuss the work.</p>
-        </div>
-        <nav className="te-contact-links" aria-label="Contact and portfolio links">
-          <a href="/documents/adhvaid-resume.pdf" download="Adhvaid Resume.pdf">Download CV (PDF) <span aria-hidden="true">↓</span></a>
-          <a href="mailto:adhvaidmv@gmail.com">Email me <span aria-hidden="true">↗</span></a>
-          <Link href="/#investigations">All work <span aria-hidden="true">↗</span></Link>
-        </nav>
+      <section className="chapter identity" id="identity" aria-labelledby="identity-title">
+      <div className="shell"><div className="chapter-top"><div><p className="label">01 / Brand identity</p><h2 id="identity-title">A signature of craft.</h2><p className="lead">Keep the familiar script. Give the cocoa emblem a consistent place across finishes and packaging.</p></div><div className="lockup"><Image src="/images/thorntons/wordmark-emblem-combined.png" alt="Thorntons identity lockup" width={644} height={188} sizes="(max-width: 760px) 175px, 265px" /><p>Est. 1911</p></div></div>
+      <div className="gallery">
+      <figure><Image src="/images/thorntons/cocoa-embossed.png" alt="Cocoa emblem embossed on ivory stock" width={1254} height={1254} sizes="(max-width: 760px) 30vw, 370px" /><figcaption>Embossed</figcaption></figure>
+      <figure><Image src="/images/thorntons/cocoa-engraved.png" alt="Cocoa emblem engraved on a dark surface" width={1254} height={1254} sizes="(max-width: 760px) 30vw, 370px" /><figcaption>Engraved</figcaption></figure>
+      <figure><Image src="/images/thorntons/cocoa-stamped.png" alt="Cocoa emblem stamped on warm paper" width={1254} height={1254} sizes="(max-width: 760px) 30vw, 370px" /><figcaption>Stamped</figcaption></figure>
       </div>
-    </section>
-  </main>;
+      <h3 className="gallery-caption">The identity in use</h3>
+      <div className="gallery">
+      <figure><Image src="/images/thorntons/packaging-origins.webp" alt="Thorntons Origins chocolate bar" width={1674} height={940} sizes="(max-width: 760px) 30vw, 370px" /><figcaption>Origins</figcaption></figure>
+      <figure><Image src="/images/thorntons/packaging-indulgence.webp" alt="A woman savours a piece of chocolate" width={1673} height={940} sizes="(max-width: 760px) 30vw, 370px" /><figcaption>Indulgence</figcaption></figure>
+      <figure><Image src="/images/thorntons/packaging-gifting.webp" alt="Thorntons concept gifting packaging" width={1673} height={940} sizes="(max-width: 760px) 92vw, 600px" /><figcaption>Gifting</figcaption></figure>
+      </div></div></section>
+      <section className="chapter concierge" id="packaging" aria-labelledby="concierge-title">
+      <div className="shell"><div className="chapter-top"><div><p className="label">02 / Gift Concierge</p><h2 id="concierge-title">A gift chosen for them.</h2><p className="lead">An online guide proposes a selection around the recipient and the occasion, then makes the personal touches easy to find.</p></div></div>
+      <div className="gifting"><Image src="/images/thorntons/gift-box-open.png" alt="Open box of assorted chocolates" width={1672} height={941} sizes="(max-width: 760px) 92vw, 600px" /><div className="worked">
+      <p className="label">Example · A host gift</p><h3>A thank-you for a dark-chocolate lover.</h3>
+      <dl><div><dt>Who it’s for</dt><dd>A host who likes dark chocolate and a bit of crunch.</dd></div>
+      <div><dt>Suggested selection</dt><dd>A cocoa-rich box with crunchy pieces, with room to swap.</dd></div>
+      <div><dt>Your finishing touch</dt><dd>“Thanks for having us. These made me think of you.”</dd></div></dl></div></div></div></section>
+      <section className="chapter atelier" id="atelier" aria-labelledby="atelier-title">
+      <div className="shell"><p className="label">03 / Chocolate Atelier</p><h2 id="atelier-title">Get closer to the craft.</h2><p className="lead">A bookable pop-up where guests work with a chocolatier and take home a gift they helped make.</p>
+      <ol className="frames"><li><Image src="/images/thorntons/atelier-discover.png" alt="Chocolate bar with cocoa and hazelnuts" width={1536} height={1024} sizes="(max-width: 760px) 92vw, 370px" /><div className="frame-copy"><p className="label">01</p><h3>Discover</h3><p>Taste how cocoa and ingredients shape flavour.</p></div></li><li><Image src="/images/thorntons/atelier-temper.png" alt="A chocolatier tempers chocolate on marble" width={1535} height={1024} sizes="(max-width: 760px) 92vw, 370px" /><div className="frame-copy"><p className="label">02</p><h3>Make</h3><p>Temper and finish chocolate with a chocolatier.</p></div></li><li><Image src="/images/thorntons/atelier-finish.png" alt="Hands holding a ribbon-tied Thorntons box" width={1536} height={1024} sizes="(max-width: 760px) 92vw, 370px" /><div className="frame-copy"><p className="label">03</p><h3>Personalise</h3><p>Choose the finishing touches and take the gift home.</p></div></li></ol>
+      </div></section>
+      <section className="finish shell" id="way-forward" aria-labelledby="pilot-title"><p className="label">The next step</p><h2 id="pilot-title">Pilot the Concierge first.</h2><p>Compare a clearer personalisation option with the existing gift at the same price. See whether more people choose it before testing willingness to pay or expanding into an Atelier pop-up.</p></section>
+      </article>
+      <footer className="end shell">
+      <span>Adhvaid MV · Thorntons</span>
+      <nav aria-label="Contact and portfolio links">
+      <Link href="/#investigations">All work</Link>
+      <Link href="/work/aldi">Next project: Aldi</Link>
+      <a href="/documents/adhvaid-resume.pdf" download="Adhvaid Resume.pdf">Download CV</a>
+      <a href="mailto:adhvaidmv@gmail.com">Email me</a>
+      </nav>
+      </footer>
+    </main>
+  );
 }
