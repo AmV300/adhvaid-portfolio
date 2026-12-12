@@ -1,4 +1,12 @@
 import Link from "next/link";
+import Image, { type StaticImageData } from "next/image";
+import campaignHero from "@/src/assets/move-softly/campaign-hero.webp";
+import morningReading from "@/src/assets/move-softly/morning-reading.webp";
+import urbanRush from "@/src/assets/move-softly/urban-rush.webp";
+import platformWalk from "@/src/assets/move-softly/platform-walk.webp";
+import emailHero from "@/src/assets/move-softly/email-hero.webp";
+import socialFrame from "@/src/assets/move-softly/social-frame.webp";
+import undergroundPoster from "@/src/assets/move-softly/underground-poster.webp";
 import type { Metadata } from "next";
 import { SiteHeader } from "@/components/SiteHeader";
 import { CaseStudyContact } from "@/components/CaseStudyContact";
@@ -11,22 +19,10 @@ export const metadata: Metadata = {
   twitter: { card: "summary_large_image", images: ["/work/move-softly/opengraph-image"] },
 };
 
-type Shape = "landscape" | "portrait" | "banner";
-
-function ImageSpace({ title, description, shape = "landscape" }: { title: string; description: string; shape?: Shape }) {
-  const ratio = { landscape: "aspect-[16/10]", portrait: "aspect-[4/5]", banner: "aspect-[2/1]" }[shape];
-  const format = { landscape: "16:10 landscape", portrait: "4:5 portrait", banner: "2:1 wide" }[shape];
+function CampaignImage({ src, alt, sizes = "(max-width: 1024px) 100vw, 70vw", priority = false }: { src: StaticImageData; alt: string; sizes?: string; priority?: boolean }) {
   return (
-    <figure className="min-w-0">
-      <div className={`relative flex ${ratio} min-h-64 w-full flex-col justify-between overflow-hidden border border-[#263B30]/20 bg-[#E2E5D8] p-5 text-[#263B30] sm:p-8`}>
-        <div className="pointer-events-none absolute inset-3 border border-[#263B30]/10 sm:inset-5" aria-hidden="true" />
-        <p className="relative text-sm uppercase tracking-[0.14em] text-[#5B6C5E]">Image space · {format}</p>
-        <div className="relative max-w-lg">
-          <p className="font-display text-2xl leading-tight tracking-[-0.04em] sm:text-3xl">{title}</p>
-          <p className="mt-3 max-w-md text-sm leading-relaxed text-[#536355] sm:text-base">{description}</p>
-        </div>
-      </div>
-      <figcaption className="mt-3 text-sm text-[#647067]">Visual to be added</figcaption>
+    <figure className="min-w-0 overflow-hidden bg-[#E2E5D8]">
+      <Image src={src} alt={alt} sizes={sizes} priority={priority} className="block h-auto w-full" />
     </figure>
   );
 }
@@ -34,21 +30,24 @@ function ImageSpace({ title, description, shape = "landscape" }: { title: string
 const moments = [
   {
     time: "Morning",
-    title: "The first step",
-    copy: "The day starts before it has found its pace. The shoe belongs in the scene as something worth wearing, with comfort already present.",
-    brief: "City morning in motion. Establish the chosen protagonist and the footwear that will appear in the next two frames.",
+    title: "Before the rush",
+    copy: "A brief pause with a book and coffee before the day picks up. The footwear is already part of his everyday routine, without asking for attention.",
+    image: morningReading,
+    alt: "The male protagonist reads outside with coffee, wearing cream and olive shoes before heading into the city.",
   },
   {
     time: "Afternoon",
-    title: "The long stretch",
-    copy: "Plans overlap, hours pass and the person keeps moving. We see the demands of the day without turning discomfort into a spectacle.",
-    brief: "The same person and shoes later in the day. Change the light and pace while preserving the visual identity of the first frame.",
+    title: "Into the rush",
+    copy: "Now he is moving with the crowd. The same clothes and shoes carry him up the steps as the pace of the day changes.",
+    image: urbanRush,
+    alt: "The same protagonist climbs busy city steps in the cream and olive shoes.",
   },
   {
-    time: "Evening",
-    title: "Still going",
-    copy: "The day settles, but the promise has not worn off. The final frame lets endurance feel natural rather than asking for a dramatic reveal.",
-    brief: "The same protagonist and footwear at dusk. A calmer setting and warmer light complete this continuous day.",
+    time: "Later",
+    title: "Still moving",
+    copy: "Further along, he walks through a quieter stretch of the city in the same pair. The promise is continuity, without a dramatic moment of relief.",
+    image: platformWalk,
+    alt: "The protagonist continues along a sunlit station walkway in the same cream and olive shoes.",
   },
 ];
 
@@ -66,7 +65,7 @@ export default function MoveSoftlyCaseStudy() {
           <p className="max-w-md text-xl leading-snug tracking-[-0.025em] md:text-2xl">Good enough to choose for its look. Comfortable enough to forget you&apos;re wearing it.</p>
         </div>
         <div className="mt-12 md:mt-16">
-          <ImageSpace title="Campaign hero" description="A cinematic city frame with one of the recurring protagonists. Show the shoe clearly and leave calm space for the campaign line." />
+          <CampaignImage src={campaignHero} alt="The two Move Softly protagonists walk through the city in coordinated cream and olive footwear." sizes="(max-width: 1280px) 100vw, 1280px" priority />
         </div>
         <div className="mt-10 grid gap-5 border-t border-[#263B30]/20 pt-5 text-sm sm:grid-cols-3">
           <p><span className="block uppercase tracking-[0.12em] text-[#647067]">Role</span><span className="mt-2 block">Strategy, campaign idea, visual direction</span></p>
@@ -110,7 +109,7 @@ export default function MoveSoftlyCaseStudy() {
           <div className="mt-16 grid gap-8 border-t border-white/20 pt-7 md:grid-cols-3">
             <div><h3 className="text-lg font-medium">Recognisable people</h3><p className="mt-3 leading-relaxed text-[#F5F2EA]/70">Keep each person&apos;s styling and appearance consistent when they return.</p></div>
             <div><h3 className="text-lg font-medium">A consistent shoe</h3><p className="mt-3 leading-relaxed text-[#F5F2EA]/70">Use the same appealing footwear design across the campaign, visible without becoming a catalogue shot.</p></div>
-            <div><h3 className="text-lg font-medium">A changing city</h3><p className="mt-3 leading-relaxed text-[#F5F2EA]/70">Lived in urban spaces, green and cream tones, and light moving from morning to dusk connect the images.</p></div>
+            <div><h3 className="text-lg font-medium">A changing city</h3><p className="mt-3 leading-relaxed text-[#F5F2EA]/70">Lived in urban spaces, green and cream tones, and changing daylight connect the images.</p></div>
           </div>
         </div>
       </section>
@@ -120,7 +119,7 @@ export default function MoveSoftlyCaseStudy() {
           <p className="text-sm uppercase tracking-[0.16em] text-[#647067]">The narrative</p>
           <div>
             <h2 className="font-display text-[clamp(2.8rem,5.5vw,5.5rem)] leading-[0.98] tracking-[-0.06em]">A day in the same pair.</h2>
-            <p className="mt-7 max-w-2xl text-lg leading-relaxed text-[#4D5D52]">One protagonist carries this sequence from morning to evening. Each frame uses the same landscape format, so the changing light and surroundings do the storytelling.</p>
+            <p className="mt-7 max-w-2xl text-lg leading-relaxed text-[#4D5D52]">One protagonist carries this sequence through the day. Each frame uses the same landscape format; the changing pace and surroundings do the storytelling.</p>
           </div>
         </div>
         <div className="mt-16 space-y-20 md:space-y-28">
@@ -131,7 +130,7 @@ export default function MoveSoftlyCaseStudy() {
                 <h3 className="font-display mt-4 text-3xl tracking-[-0.05em] md:text-4xl">{moment.title}</h3>
                 <p className="mt-5 max-w-sm leading-relaxed text-[#4D5D52]">{moment.copy}</p>
               </div>
-              <ImageSpace title={moment.title} description={moment.brief} />
+              <CampaignImage src={moment.image} alt={moment.alt} />
             </article>
           ))}
         </div>
@@ -148,16 +147,16 @@ export default function MoveSoftlyCaseStudy() {
           </div>
           <div className="mt-14 grid gap-10 lg:grid-cols-[1.15fr_0.85fr] lg:items-start lg:gap-14">
             <div>
-              <ImageSpace title="Email hero" description="A wide cinematic frame with room for the campaign line. Product and setting must read clearly in desktop and mobile crops." />
+              <CampaignImage src={emailHero} alt="Move Softly email campaign visual with a woman walking in cream and olive shoes and the line Comfort that doesn't clock out." sizes="(max-width: 1024px) 100vw, 720px" />
               <p className="mt-4 max-w-xl text-sm leading-relaxed text-[#647067]">A first impression that makes the footwear desirable before explaining the comfort promise.</p>
             </div>
             <div className="max-w-lg lg:ml-auto">
-              <ImageSpace title="Social frame" description="A vertical moment from another day. Use the second protagonist here; preserve the shoe design and visual treatment." shape="portrait" />
+              <CampaignImage src={socialFrame} alt="The male protagonist walks through a busy station in the cream and olive shoes." sizes="(max-width: 1024px) 100vw, 520px" />
               <p className="mt-4 max-w-md text-sm leading-relaxed text-[#647067]">A closer expression that feels like a still from the same campaign.</p>
             </div>
           </div>
           <div className="mt-14 border-t border-[#263B30]/20 pt-10">
-            <ImageSpace title="Out of home" description="A concise line and clear shoe silhouette in a transit space. Compose the scene to remain legible at a glance." shape="banner" />
+            <CampaignImage src={undergroundPoster} alt="A Move Softly advertisement on a London Underground platform showing the female protagonist and the line Comfort that doesn't clock out." sizes="(max-width: 1280px) 100vw, 1280px" />
             <p className="mt-4 max-w-xl text-sm leading-relaxed text-[#647067]">The message appears where people are already moving through a long day.</p>
           </div>
         </div>
@@ -168,7 +167,7 @@ export default function MoveSoftlyCaseStudy() {
         <div>
           <h2 className="font-display text-[clamp(2.8rem,5.5vw,5.5rem)] leading-[0.98] tracking-[-0.06em]">Does the promise match real life?</h2>
           <p className="mt-8 max-w-2xl text-lg leading-relaxed text-[#4D5D52]">The retail observation gave this concept its starting point. Before a real launch, I would test when people notice their shoes during the day, how they weigh style against comfort, and whether the campaign makes them believe a shoe could deliver both.</p>
-          <p className="mt-7 max-w-2xl text-lg leading-relaxed text-[#4D5D52]">That feedback would sharpen the audience, wording and product proof. The image spaces here outline a coherent campaign set; they do not suggest the visuals or results already exist.</p>
+          <p className="mt-7 max-w-2xl text-lg leading-relaxed text-[#4D5D52]">That feedback would sharpen the audience, wording and product proof. The images show a proposed visual system; the audience and product claims remain unvalidated.</p>
         </div>
       </section>
 
