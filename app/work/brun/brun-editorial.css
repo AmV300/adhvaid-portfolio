@@ -14,3 +14,34 @@
 /* The existing 1600×534 still contains baked-in bars above row 84 and below row 450. */
 .brun-editorial .film-frame{position:relative;overflow:hidden;aspect-ratio:1600/365}
 .brun-editorial .film-frame img{position:absolute;inset:0 auto auto 0;width:100%;height:auto;aspect-ratio:auto;transform:translateY(-15.92%);object-fit:initial}
+
+/* Let the image reach both edges of the film band; only the copy keeps padding. */
+.brun-editorial .story .wrap {
+  align-items: stretch;
+  padding-block: 0;
+}
+.brun-editorial .story .wrap > div {
+  align-self: center;
+  padding-block: clamp(21px, 3.2vw, 45px);
+}
+.brun-editorial .film-frame {
+  aspect-ratio: auto;
+  min-height: clamp(200px, 22vw, 330px);
+}
+/* 365 of 534 source pixels are visible; keep that content centered as it fills. */
+.brun-editorial .film-frame img {
+  inset: 0 auto auto 50%;
+  max-width: none;
+  width: auto;
+  height: 146.30137%;
+  transform: translate(-50%, -15.92%);
+}
+@media (max-width: 660px) {
+  .brun-editorial .story .wrap {
+    gap: 0;
+  }
+  .brun-editorial .film-frame {
+    aspect-ratio: 2.7;
+    min-height: 0;
+  }
+}
