@@ -10,3 +10,34 @@
 @media(max-width:360px){.dark-homepage .hero{min-height:535px}.dark-homepage .work-head h2{font-size:30px}}
 @media(prefers-reduced-motion:reduce){.dark-homepage *,.dark-homepage *::after,.dark-homepage *::before{scroll-behavior:auto!important;transition:none!important}}
 .dark-homepage .tagline{font-size:17px;font-weight:700;margin:22px 0 7px}.dark-homepage .intro{margin:0 0 17px;max-width:430px}.dark-homepage .work-head{margin-bottom:7px}.dark-homepage .work-intro{margin:0 0 15px;color:var(--muted);max-width:660px}.dark-homepage .card p{font-size:13px;max-width:31ch}.dark-homepage .about p{max-width:54ch}.dark-homepage .about>div+div{padding-inline-start:28px}@media(max-width:640px){.dark-homepage .copy{width:100%}.dark-homepage h1{font-size:clamp(49px,14.7vw,92px)}.dark-homepage .tagline{font-size:14px;margin-top:16px}.dark-homepage .intro{max-width:34ch;margin-bottom:12px}.dark-homepage .about>div+div{padding-inline-start:0}.dark-homepage .card p{font-size:12px}.dark-homepage .work-intro{font-size:13px}}
+
+/* Shared homepage rhythm: equal section breaks, tighter content groupings. */
+.dark-homepage{
+  --section-space:clamp(28px,3vw,42px);
+  --grid-gap:clamp(14px,1.45vw,20px);
+}
+.dark-homepage .work,
+.dark-homepage .about{padding-block:var(--section-space)}
+.dark-homepage .work-head{margin-bottom:12px}
+.dark-homepage .work-intro{margin-bottom:clamp(14px,1.6vw,22px)}
+.dark-homepage .grid{gap:calc(var(--grid-gap) + 4px) var(--grid-gap)}
+.dark-homepage .card{padding-bottom:16px}
+.dark-homepage #contact{scroll-margin-top:var(--section-space)}
+
+@media (min-width:641px) and (max-width:1050px){
+  .dark-homepage .hero{min-height:clamp(410px,48vw,512px)}
+  .dark-homepage h1{font-size:clamp(79px,12.4vw,130px)}
+  .dark-homepage .hero .copy{padding-block:40px}
+  .dark-homepage .hero .intro{max-width:36ch}
+  .dark-homepage .visual{width:clamp(440px,55vw,580px);right:clamp(-72px,-5.5vw,-36px);bottom:-48px}
+}
+
+@media (max-width:820px){
+  .dark-homepage .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+@media (max-width:640px){
+  .dark-homepage .hero{min-height:0}
+  .dark-homepage .visual{width:min(112%,460px)}
+  .dark-homepage .hero .copy{padding:clamp(250px,calc(26vw + 210px),350px) 0 var(--section-space)}
+}
