@@ -39,7 +39,7 @@
 .portfolio-home .projects a:hover h3:after{transform:translate(3px,-3px)}
 .portfolio-home .projects p, .portfolio-home #about p{color:var(--grey);line-height:1.55}
 .portfolio-home #about{display:grid;grid-template-columns:45% auto;margin:6vw 0 10vw;align-items:center}
-.portfolio-home #about h2{font-size:min(15vw,215px);color:var(--accent)}
+.portfolio-home #about h2{font-size:min(15vw,215px);color:var(--ink);text-transform:none}
 .portfolio-home #about p{max-width:47ch;font-size:clamp(17px,1.4vw,22px);letter-spacing:-.02em}
 .portfolio-home #about .first{font-size:clamp(25px,2.4vw,39px);line-height:1.22;color:inherit;margin-bottom:24px;letter-spacing:-.045em}
 .portfolio-home footer{border-top:1px solid #c8c6bf;padding-bottom:7vw}
