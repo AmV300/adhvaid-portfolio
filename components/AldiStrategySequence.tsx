@@ -145,28 +145,25 @@ export function AldiStrategySequence() {
         <div className="aldi-strategy-layer">
           <div className="aldi-strategy-inner">
             <p className="text-xs uppercase tracking-[0.18em] text-[#6B6B6B] md:text-sm">
-              Strategic Opportunity
+              The opportunity
             </p>
 
             <div className="aldi-strategy-content">
               <div className="max-w-4xl">
-                <p className="text-xs uppercase tracking-[0.14em] text-[#6B6B6B]">
-                  The unresolved opportunity
-                </p>
                 <p className="font-display mt-5 text-4xl font-medium leading-[1.02] tracking-[-0.055em] md:text-6xl">
-                  Aldi already talks about how much shoppers can save.
+                  Aldi already helps people spend less on groceries.
                 </p>
                 <p className="mt-7 max-w-2xl text-lg leading-relaxed text-[#6B6B6B] md:text-xl">
-                  But a price comparison cannot show why that money matters.
+                  What if it could also help people see what those savings make possible in their everyday lives?
                 </p>
               </div>
 
               <p className="aldi-strategy-shift font-display text-left text-[clamp(2.8rem,6.2vw,6.25rem)] font-medium leading-[0.94] tracking-[-0.065em]">
-                What does
+                What if Aldi
                 <br />
-                every saving
+                had your
                 <br />
-                make possible?
+                back?
               </p>
             </div>
           </div>
@@ -189,8 +186,7 @@ export function AldiStrategySequence() {
 
               <div className="mt-12 grid gap-8 border-t border-[#F6F5F0]/15 pt-7 md:mt-16 md:grid-cols-2 md:pt-8">
                 <p className="max-w-xl text-xl leading-relaxed text-[#D0CFC8] md:text-2xl">
-                  Affordability is not the compromise. It is what helps people
-                  protect the choices that matter beyond the shop.
+                  Choosing affordable groceries doesn&apos;t have to feel like giving something up. It can help people make room for other things they care about.
                 </p>
 
                 <div>
