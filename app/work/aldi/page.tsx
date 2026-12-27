@@ -11,7 +11,7 @@ import { CaseStudyContact } from "@/components/CaseStudyContact";
 export const metadata: Metadata = {
   title: "Care, Not Compromise",
   description:
-    "An independent brand strategy investigation exploring how Aldi could make value feel more human.",
+    "An independent project exploring how Aldi UK could build customer loyalty without a loyalty programme.",
   alternates: { canonical: "/work/aldi" },
   openGraph: { url: "/work/aldi", images: [{ url: "/work/aldi/opengraph-image", width: 1200, height: 630, alt: "Aldi UK strategy concept by Adhvaid MV" }] },
   twitter: { card: "summary_large_image", images: ["/work/aldi/opengraph-image"] },
@@ -23,7 +23,7 @@ const navigation = [
   { label: "Insight", href: "#insight" },
   { label: "Strategy", href: "#strategy" },
   { label: "Big Idea", href: "#big-idea" },
-  { label: "Expressions", href: "#expressions" },
+  { label: "In practice", href: "#expressions" },
   { label: "Journey", href: "#journey" },
   { label: "Reflection", href: "#reflection" },
 ];
@@ -34,7 +34,7 @@ export default function AldiCaseStudy() {
       <SiteHeader />
 
       <CaseStudyHero
-        eyebrow="Aldi UK · Independent Spec Project"
+        eyebrow="Aldi UK · Independent Concept Project"
         title={
           <>
             Care,
@@ -43,10 +43,10 @@ export default function AldiCaseStudy() {
             Not Compromise
           </>
         }
-        summary="Reframing value from what people save to what those savings make possible."
+        summary="Could Aldi build a stronger connection with its customers without introducing a loyalty programme?"
         imageSrc="/images/aldi/aldi-cover.png"
         imageAlt="A parent helping their child at a kitchen table beside an Aldi shopping bag"
-        meta="Brand Strategy · Consumer Insight · Campaign Platform"
+        meta="Brand Strategy · Customer Experience · Campaign Concepts"
         disclaimer="Not affiliated with or endorsed by Aldi."
       />
 
@@ -58,62 +58,48 @@ export default function AldiCaseStudy() {
             <p className="text-xs uppercase tracking-[0.2em] text-[#6B6B6B] md:text-sm">
               Project Overview
             </p>
-            <p className="text-xs uppercase tracking-[0.24em] tabular-nums text-[#9A9A93] md:text-sm">
-              01 <span className="text-[#C7C6BF]">/ 08</span>
-            </p>
+            
           </div>
 
           <h2 className="font-display mt-14 max-w-[68rem] text-[3rem] font-medium leading-[0.9] tracking-[-0.065em] md:mt-24 md:text-[6.5rem]">
-            Making value feel like care.
+            Loyalty without a loyalty programme.
           </h2>
 
           <div className="mt-12 max-w-2xl md:mt-16">
             <p className="text-xl leading-[1.5] text-[#2E2E2B] md:text-2xl">
-              A brand strategy investigation that reframes Aldi&apos;s low
-              prices around the care behind everyday savings.
+              Aldi is a discount supermarket chain best known for its affordable groceries. In the UK, its approach to value does not rely on a traditional points-based loyalty programme.
             </p>
 
-            <p className="mt-6 max-w-xl text-sm leading-relaxed text-[#7A7A74]">
-              <span className="font-medium text-[#4F4F4A]">Approach:</span>{" "}
-              desk research into shopper pressure, Aldi&apos;s public value
-              positioning and category communication, followed by a
-              speculative strategic hypothesis.
+            <p className="mt-6 text-lg leading-relaxed text-[#5F5F5A]">
+              I wanted to explore whether small, meaningful changes to the way people experience Aldi could make customers feel that the brand is on their side.
             </p>
           </div>
 
           <dl className="mt-16 grid border-t border-[#111111]/15 md:mt-24 md:grid-cols-3">
             <div className="pt-8 md:pr-10">
               <dt className="text-xs uppercase tracking-[0.18em] text-[#8A8A84]">
-                Role
+                My role
               </dt>
               <dd className="mt-5 text-[1.1rem] leading-[1.5] text-[#2E2E2B]">
-                Brand Strategy
-                <br />
-                Consumer Insight
-                <br />
-                Campaign Development
+                Brand research, strategy and development of the campaign and shopping experience concepts.
               </dd>
             </div>
 
             <div className="border-t border-[#111111]/12 pt-8 md:border-l md:border-t-0 md:px-10">
               <dt className="text-xs uppercase tracking-[0.18em] text-[#8A8A84]">
-                Challenge
+                My approach
               </dt>
               <dd className="mt-5 max-w-xs text-[1.1rem] leading-[1.5] text-[#2E2E2B]">
-                Reframing affordability into emotional value.
+                Reviewed existing research and Aldi&apos;s communication, then developed and explored an idea.
               </dd>
             </div>
 
             <div className="border-t border-[#111111]/12 pt-8 md:border-l md:border-t-0 md:pl-10">
               <dt className="text-xs uppercase tracking-[0.18em] text-[#8A8A84]">
-                Deliverables
+                What I created
               </dt>
               <dd className="mt-5 text-[1.1rem] leading-[1.5] text-[#2E2E2B]">
-                Campaign Platform
-                <br />
-                Customer Experience
-                <br />
-                Film and Digital Concepts
+                Concepts for a receipt, savings app, in-store messaging, a film and social media.
               </dd>
             </div>
           </dl>
@@ -127,21 +113,18 @@ export default function AldiCaseStudy() {
             <p className="text-xs uppercase tracking-[0.2em] text-[#6B6B6B] md:text-sm">
               The Challenge
             </p>
-            <p className="text-xs uppercase tracking-[0.24em] tabular-nums text-[#9A9A93] md:text-sm">
-              02 <span className="text-[#C7C6BF]">/ 08</span>
-            </p>
+            
           </div>
 
           <h2 className="font-display mt-14 max-w-[56rem] text-[2.4rem] font-medium leading-[0.98] tracking-[-0.055em] md:mt-20 md:text-[4rem]">
-            How could Aldi make value feel less transactional and more human?
+            How could Aldi give people another reason to keep coming back, beyond low prices?
           </h2>
 
           <p className="mt-10 max-w-2xl text-xl leading-[1.5] text-[#2E2E2B] md:mt-12 md:text-2xl">
-            Aldi publicly leads with low prices and savings. Kantar reports that
-            shoppers feeling the most financial pressure are trading down.
-            I treated the link between saving and care as a hypothesis: could
-            Aldi keep clear price proof while recognising what that value enables?
+            Many supermarkets use loyalty cards, points and member discounts to encourage people to return. Aldi takes a simpler approach: offering low prices to everyone. The challenge was to build on that approach, not change it. Could Aldi give customers a more personal reason to return?
           </p>
+
+          <p className="mt-4 max-w-2xl text-sm text-[#6B6B6B]"><a className="underline underline-offset-4" href="https://www.aldi.co.uk/save" target="_blank" rel="noopener noreferrer">See how Aldi communicates its savings ↗</a></p>
 
           <div className="mx-auto mt-16 grid max-w-5xl gap-10 border-y border-[#111111]/15 py-10 text-center md:mt-24 md:grid-cols-[0.65fr_1.35fr] md:items-center md:gap-16 md:text-left">
             <div className="flex flex-col items-center md:items-start">
@@ -160,14 +143,10 @@ export default function AldiCaseStudy() {
             <div className="grid gap-8 text-left sm:grid-cols-[1fr_auto_1fr] sm:items-center">
               <div>
                 <p className="text-xs uppercase tracking-[0.14em] text-[#6B6B6B]">
-                  Functional value
+                  What Aldi offers
                 </p>
                 <p className="mt-4 leading-relaxed">
-                  Lower prices
-                  <br />
-                  Saving money
-                  <br />
-                  Everyday affordability
+                  Affordable groceries and money left over after the shop.
                 </p>
               </div>
 
@@ -180,14 +159,10 @@ export default function AldiCaseStudy() {
 
               <div>
                 <p className="text-xs uppercase tracking-[0.14em] text-[#6B6B6B]">
-                  Emotional opportunity
+                  The opportunity
                 </p>
                 <p className="mt-4 leading-relaxed">
-                  What savings protect
-                  <br />
-                  What savings enable
-                  <br />
-                  What savings make possible
+                  Helping customers see what that money could do for them.
                 </p>
               </div>
             </div>
@@ -200,17 +175,16 @@ export default function AldiCaseStudy() {
         >
           <div className="section-heading-grid grid gap-10 md:grid-cols-[minmax(0,0.72fr)_minmax(0,1.8fr)]">
             <p className="section-eyebrow text-xs uppercase tracking-[0.18em] text-[#6B6B6B] md:text-sm">
-              The Human Insight
+              The idea behind saving
             </p>
 
             <div className="max-w-5xl">
-              <p className="mb-5 text-xs uppercase tracking-[0.14em] text-[#6B6B6B]">Working hypothesis, not a research finding</p>
               <p className="font-display text-4xl font-medium leading-[1.02] tracking-[-0.055em] md:text-6xl">
-                People don&apos;t budget because they want to.
+                Saving isn&apos;t always about spending less.
               </p>
 
               <p className="mt-8 font-display text-4xl font-medium leading-[1.02] tracking-[-0.055em] text-[#65655F] md:text-6xl">
-                They do it because they care.
+                Sometimes it&apos;s about having more for something else.
               </p>
             </div>
           </div>
@@ -219,53 +193,36 @@ export default function AldiCaseStudy() {
             <div className="grid gap-9 md:grid-cols-[minmax(0,0.72fr)_minmax(0,1.8fr)]">
               <div>
                 <p className="text-xs uppercase tracking-[0.14em] text-[#6B6B6B]">
-                  Behind the basket
-                </p>
-                <p className="mt-4 max-w-[13rem] text-sm leading-relaxed text-[#6B6B6B]">
-                  The reason rarely appears on the shopping list.
+                  What savings can mean
                 </p>
               </div>
 
               <div>
                 <p className="font-display max-w-3xl text-3xl font-medium leading-tight tracking-[-0.045em] md:text-4xl">
-                  A saving might protect something beyond the shop.
+                  A few pounds saved on groceries could make a difference elsewhere.
                 </p>
 
                 <div className="mt-9 grid gap-x-8 gap-y-0 sm:grid-cols-2">
                   {[
-                    ["01", "A family meal"],
-                    ["02", "A child’s opportunity"],
-                    ["03", "A personal goal"],
-                    ["04", "A little extra security"],
-                  ].map(([number, observation]) => (
+                    "A day out with the family",
+                    "A child’s school trip",
+                    "Something you’ve been saving for",
+                    "A little money set aside for later",
+                  ].map((observation) => (
                     <div
                       key={observation}
-                      className="flex min-h-20 items-center justify-between gap-6 border-t border-[#111111]/15"
+                      className="flex min-h-20 items-center gap-6 border-t border-[#111111]/15"
                     >
                       <p className="text-sm text-[#4F4F4A]">{observation}</p>
-                      <p className="text-xs text-[#7C7C75]">{number}</p>
                     </div>
                   ))}
                 </div>
 
                 <p className="mt-9 max-w-2xl text-lg leading-relaxed text-[#5F5F5A]">
-                  Comparing prices and planning meals may reflect care and
-                  responsibility. These are possible motivations, not observed
-                  customer stories. The campaign should recognise effort without
-                  presuming why anyone saves.
+                  Everyone has their own reasons for saving. Aldi doesn&apos;t need to know those reasons to help people make the most of what they save.
                 </p>
               </div>
             </div>
-          </div>
-        </section>
-
-        <section className="case-study-anchor border-y border-[#111111]/15 py-10 md:py-14" aria-labelledby="aldi-evidence-title">
-          <p className="text-xs uppercase tracking-[0.18em] text-[#6B6B6B]">Evidence to decision</p>
-          <h2 id="aldi-evidence-title" className="font-display mt-5 max-w-3xl text-3xl font-medium tracking-[-0.05em] md:text-5xl">Keep the price proof. Add meaning around it.</h2>
-          <div className="mt-10 grid gap-8 md:grid-cols-3">
-            <div><h3 className="text-xs uppercase tracking-[0.14em] text-[#6B6B6B]">What is documented</h3><p className="mt-4 leading-relaxed">Kantar found 78% of shoppers in its most pressured group were actively buying cheaper groceries. Aldi&apos;s own communication emphasises savings and price comparisons.</p><div className="mt-4 flex flex-wrap gap-4 text-sm underline underline-offset-4"><a href="https://www.kantar.com/uki/inspiration/fmcg/2024-wp-easter-sales-spring-early" target="_blank" rel="noopener noreferrer">Kantar survey ↗</a><a href="https://www.aldi.co.uk/save" target="_blank" rel="noopener noreferrer">Aldi savings ↗</a></div></div>
-            <div><h3 className="text-xs uppercase tracking-[0.14em] text-[#6B6B6B]">What I inferred</h3><p className="mt-4 leading-relaxed">Saving may serve goals beyond the basket. The survey does not establish that shoppers see budgeting as care; that is the proposition to investigate with customers.</p></div>
-            <div><h3 className="text-xs uppercase tracking-[0.14em] text-[#6B6B6B]">What I chose</h3><p className="mt-4 leading-relaxed">Keep the real saving visible at checkout. Add a respectful line about possibility, and let any personal goal be chosen privately by the customer. Price stays useful; the message adds recognition.</p></div>
           </div>
         </section>
 
@@ -274,18 +231,16 @@ export default function AldiCaseStudy() {
         <section id="expressions" className="case-study-anchor">
           <div className="section-heading-grid grid gap-10 md:grid-cols-[minmax(0,0.72fr)_minmax(0,1.8fr)]">
             <p className="section-eyebrow text-xs uppercase tracking-[0.18em] text-[#6B6B6B] md:text-sm">
-              Campaign Expression
+              How it works
             </p>
 
             <div>
               <h2 className="font-display max-w-4xl text-4xl font-medium leading-[1.02] tracking-[-0.055em] md:text-6xl">
-                One strategy, expressed throughout everyday shopping.
+                Small changes to everyday shopping.
               </h2>
 
               <p className="mt-7 max-w-2xl text-lg leading-relaxed text-[#6B6B6B]">
-                The platform lives wherever customers experience Aldi. Each
-                touchpoint recognises care without assuming why an individual
-                customer chooses to save.
+                The idea is more than an advertising campaign. I explored how it could work in a receipt, an app, in stores, and through the stories Aldi tells in film and social media.
               </p>
             </div>
           </div>
@@ -297,16 +252,10 @@ export default function AldiCaseStudy() {
                   01 · Receipt
                 </p>
                 <h3 className="font-display mt-5 text-4xl font-medium leading-tight tracking-[-0.05em] md:text-5xl">
-                  A receipt that recognises the choice.
+                  Show customers what they saved.
                 </h3>
                 <p className="mt-6 max-w-lg text-lg leading-relaxed text-[#6B6B6B]">
-                  Shoppers would see one number on the receipt: how much less
-                  their basket cost at Aldi than the same items at one named
-                  supermarket that day. They would not see which individual
-                  products cost more or less. Those prices would still count in
-                  the calculation; products without a reliable match would be
-                  left out. The £8.40 is just an example. Real prices and
-                  product matches would need checking.
+                  Alongside the amount paid, the receipt would show how much the customer saved in total by shopping at Aldi compared with equivalent products at another named supermarket. A short message would remind them that the money they saved is theirs to put towards whatever matters to them.
                 </p>
               </div>
 
@@ -354,7 +303,7 @@ export default function AldiCaseStudy() {
                     What matters to you?
                   </p>
                   <p className="font-display mt-8 text-3xl font-medium leading-tight tracking-[-0.045em]">
-                    Give your progress a meaning of your own.
+                    What are you saving for?
                   </p>
                   <div className="mt-16 space-y-3 text-sm">
                     <p className="border-b border-[#111111]/15 pb-3">Family</p>
@@ -373,15 +322,10 @@ export default function AldiCaseStudy() {
                   02 · App Experience
                 </p>
                 <h3 className="font-display mt-5 text-4xl font-medium leading-tight tracking-[-0.05em] md:text-5xl">
-                  Seeing value accumulate.
+                  See the savings add up.
                 </h3>
                 <p className="mt-6 max-w-lg text-lg leading-relaxed text-[#6B6B6B]">
-                  The app would add up those basket comparisons in the
-                  background. It would show a monthly or six-month saving only
-                  when the overall total is positive, without listing products
-                  that cost more or less. Shoppers could privately connect that
-                  total to a goal. These figures are examples; real totals
-                  would need checked prices and product matches.
+                  An app could add up the basket savings from each shopping trip so customers can see how much they have saved over time. They could also choose a personal goal and see how much their savings could contribute to it. No points to collect or rewards to redeem.
                 </p>
               </div>
             </section>
@@ -392,12 +336,10 @@ export default function AldiCaseStudy() {
                   03 · In-store
                 </p>
                 <h3 className="font-display mt-5 text-4xl font-medium leading-tight tracking-[-0.05em] md:col-span-5 md:text-5xl">
-                  Bringing meaning into the everyday shop.
+                  A little encouragement in the store.
                 </h3>
                 <p className="mt-10 max-w-2xl text-lg leading-relaxed text-[#6B6B6B] md:col-span-7 md:mt-9">
-                  The campaign appears sparingly in the environment. It
-                  recognises thoughtful choices without covering the store in
-                  emotional messaging or replacing useful price information.
+                  Small messages around the store would remind people that an affordable shop can leave more room in their budget for other things. Prices would still be easy to find, and the messages would not get in the way of shopping.
                 </p>
               </div>
 
@@ -445,8 +387,7 @@ export default function AldiCaseStudy() {
                     The yes that matters.
                   </h3>
                   <p className="mt-6 max-w-md text-lg leading-relaxed text-[#6B6B6B]">
-                    A film that follows careful choices from the shopping list
-                    to the moment they make possible.
+                    The film tells the story of a parent making small, careful choices while shopping, and how those savings help them say yes to a child&apos;s school trip.
                   </p>
                 </div>
 
@@ -476,10 +417,7 @@ export default function AldiCaseStudy() {
                     Small choices. More room for the moments that matter.
                   </p>
                   <p className="mt-7 max-w-xl text-lg leading-relaxed text-[#6B6B6B]">
-                    A portrait-led social system keeps the focus on ordinary
-                    life beyond the shop. The writing connects practical
-                    savings to possibility without inventing a personal story
-                    for the customer.
+                    Social posts would tell simple stories about everyday life and the things people might make possible by saving a little on their groceries.
                   </p>
                 </div>
               </div>
@@ -493,11 +431,11 @@ export default function AldiCaseStudy() {
         >
           <div className="section-heading-grid grid gap-10 md:grid-cols-[minmax(0,0.72fr)_minmax(0,1.8fr)]">
             <p className="section-eyebrow text-xs uppercase tracking-[0.18em] text-[#6B6B6B] md:text-sm">
-              Connected Journey
+              The shopping journey
             </p>
 
             <h2 className="font-display max-w-4xl text-4xl font-medium leading-[1.02] tracking-[-0.055em] md:text-6xl">
-              One idea. Four moments of recognition.
+              How it fits into a normal shopping trip.
             </h2>
           </div>
 
@@ -506,33 +444,33 @@ export default function AldiCaseStudy() {
               {
                 number: "01",
                 phase: "Before the shop",
-                action: "Reframe value",
+                action: "See what saving can mean",
                 description:
-                  "Film and social introduce saving as an expression of care, not sacrifice.",
+                  "Films and social posts show what everyday savings could help make possible.",
                 touchpoint: "Campaign + Social",
               },
               {
                 number: "02",
                 phase: "During the shop",
-                action: "Support the choice",
+                action: "Shop as usual",
                 description:
-                  "In-store messages recognise thoughtful decisions without interrupting useful price information.",
+                  "Small reminders in the store sit alongside the usual low prices.",
                 touchpoint: "In-store",
               },
               {
                 number: "03",
                 phase: "At checkout",
-                action: "Make progress visible",
+                action: "See the saving",
                 description:
-                  "The receipt shows a checked saving and a line about what it could make possible.",
+                  "The receipt tells customers how much they saved on their shop.",
                 touchpoint: "Receipt",
               },
               {
                 number: "04",
                 phase: "After the shop",
-                action: "Let meaning continue",
+                action: "Watch savings add up",
                 description:
-                  "The app helps customers connect accumulated savings to a goal they choose for themselves.",
+                  "Customers can see their savings over time and link them to a personal goal in the app.",
                 touchpoint: "App experience",
               },
             ].map(({ number, phase, action, description, touchpoint }) => (
@@ -569,33 +507,29 @@ export default function AldiCaseStudy() {
           </p>
 
           <h2 className="font-display mt-8 max-w-4xl text-4xl font-medium leading-[1.02] tracking-[-0.055em] md:text-5xl">
-            Recognition without assumption.
+            Building loyalty through the shopping experience.
           </h2>
 
           <p className="mt-7 max-w-3xl text-lg leading-relaxed text-[#5F5F5A]">
-            The platform is strongest when Aldi acknowledges the effort behind
-            saving without claiming to know why any individual customer does
-            it.
+            I wanted to build on what Aldi already does well, rather than ask the brand to change its business model. The aim is for customers to feel supported in their day-to-day lives, not to give them another reason to spend money.
           </p>
 
           <div className="mt-14 grid gap-8 border-t border-[#111111]/15 pt-7 md:grid-cols-3">
             <div>
               <h3 className="text-xs uppercase tracking-[0.14em] text-[#6B6B6B]">
-                What worked
+                What I wanted to keep
               </h3>
               <p className="mt-4 leading-relaxed">
-                The strategy builds on Aldi&apos;s established strength in
-                affordability rather than attempting to replace it.
+                Affordable groceries and a simple shopping experience remain at the heart of the brand.
               </p>
             </div>
 
             <div>
               <h3 className="text-xs uppercase tracking-[0.14em] text-[#6B6B6B]">
-                What required care
+                What I had to consider
               </h3>
               <p className="mt-4 leading-relaxed">
-                Emotional branding around money must remain respectful and
-                avoid assuming an individual customer&apos;s circumstances.
+                People save for different reasons. The campaign should leave them free to decide what their own savings mean.
               </p>
             </div>
 
@@ -604,26 +538,22 @@ export default function AldiCaseStudy() {
                 What I would test
               </h3>
               <p className="mt-4 leading-relaxed">
-                Interview shoppers about what saving means to them. Then A/B
-                test the care-led line against a price-only receipt with the
-                same verified saving. Measure comprehension, relevance and
-                trust before piloting any private goal-setting in the app.
+                I would speak to shoppers about what saving means to them, then test whether the new receipt feels more helpful and makes Aldi feel more trustworthy than a receipt showing only the price.
               </p>
             </div>
           </div>
 
           <p className="mt-12 max-w-2xl text-lg font-medium leading-relaxed tracking-[-0.02em]">
-            I learned that strong strategy can reveal new meaning inside a
-            benefit people already understand.
+            A loyalty programme can reward a purchase. I wanted to explore whether the shopping experience itself could give customers a reason to feel loyal.
           </p>
         </section>
 
         <section className="pb-4 pt-8 text-center">
           <p className="font-display mx-auto max-w-5xl text-4xl font-medium leading-[1.03] tracking-[-0.055em] md:text-7xl">
-            Value is not only what remains on the receipt.
+            A reason to come back.
           </p>
           <p className="font-display mx-auto mt-6 max-w-5xl text-4xl font-medium leading-[1.03] tracking-[-0.055em] text-[#6B6B6B] md:text-7xl">
-            It is what becomes possible afterwards.
+            Because Aldi has your back.
           </p>
 
           <p className="mt-12 text-xs uppercase tracking-[0.18em] text-[#6B6B6B]">
