@@ -24,14 +24,14 @@ export default function Home() {
 play('figure img',[{opacity:0,clipPath:'circle(0% at 46% 42%)'},{opacity:1,clipPath:'circle(85% at 46% 42%)'}],990,1080);
 play('h1 span:first-child b',[{opacity:0,transform:'translateX(-25%)'},{opacity:1,transform:'none'}],1240,990);
 play('h1 span:last-child b',[{clipPath:'inset(0 100% 0 0)'},{clipPath:'inset(0 0% 0 0)'}],1450,920);
-['header','article p','.link'].forEach((s,i)=>play(s,[{opacity:0},{opacity:1}],1820+i*125,650,'ease-in-out'))
+['header','article p'].forEach((s,i)=>play(s,[{opacity:0},{opacity:1}],1820+i*125,650,'ease-in-out'))
     return () => animations.forEach(animation => animation.cancel());
   }, []);
   return (
     <div ref={home} className="portfolio-home">
       <div className="portfolio-wrap">
 <header id="top"><a className="brand" href="#top">Adhvaid MV</a><nav><a href="#work">Work</a><a href="#about">About</a><a href="#connect">Let’s connect</a></nav></header>
-<main><div className="hero"><figure><div className="disc"></div><img src="/images/homepage/portrait.webp" alt="Adhvaid MV" width="1292" height="1218" /></figure><article><h1><span><b>Creative</b></span> <span><b>Strategist<i>.</i></b></span></h1><p>Curious about people. Intentional about brands.</p><a className="link" href="#work">View my work <em>↓</em></a></article></div>
+<main><div className="hero"><figure><div className="disc"></div><img src="/images/homepage/portrait.webp" alt="Adhvaid MV" width="1292" height="1218" /></figure><article><h1><span><b>Creative</b></span> <span><b>Strategist<i>.</i></b></span></h1><p>Curious about people. Intentional about brands.</p></article></div>
 <section id="work"><span id="investigations" /><h2>Selected work</h2><div className="projects">
 <a href="/work/aldi"><div><img src="/images/aldi/aldi-cover.png" alt="" /></div><h3>Aldi</h3><p>Brand strategy · Campaign concept</p></a>
 <a href="/work/thorntons"><div><img src="/images/thorntons/packaging-gifting.webp" alt="" /></div><h3>Thorntons</h3><p>Brand repositioning</p></a>
