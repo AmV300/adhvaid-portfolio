@@ -173,8 +173,7 @@ export default function MoveSoftlyCaseStudy() {
         <h2 className="font-display mx-auto max-w-5xl text-[clamp(3.2rem,7vw,7rem)] leading-[0.94] tracking-[-0.07em]">Comfort that doesn&apos;t clock out.</h2>
         <p className="mx-auto mt-7 max-w-xl text-lg text-[#F5F2EA]/70">Made to move through the full rhythm of real life.</p>
         <div className="mt-12 flex flex-wrap items-center justify-center gap-x-10 gap-y-3 text-sm">
-          <a href="/presentations/move-softly.pdf" target="_blank" rel="noreferrer" className="inline-flex min-h-11 items-center border-b border-white/60 hover:border-white">Original concept presentation (PDF)</a>
-          <Link href="/work/aldi" className="inline-flex min-h-11 items-center border-b border-white/35 hover:border-white">Previous work</Link>
+<Link href="/work/aldi" className="inline-flex min-h-11 items-center border-b border-white/35 hover:border-white">Previous work</Link>
           <Link href="/work/thorntons" className="inline-flex min-h-11 items-center border-b border-white/35 hover:border-white">Next work</Link>
         </div>
       </section>
