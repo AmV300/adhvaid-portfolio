@@ -6,6 +6,7 @@ import currentFeed from "@/src/assets/brun/current-feed.webp";
 import bigIdea from "@/src/assets/brun/big-idea.webp";
 import socialFeed from "@/src/assets/brun/social-feed.webp";
 import "./brun-editorial.css";
+import { CaseStudyContact } from "@/components/CaseStudyContact";
 
 const description = "An independent Instagram launch concept for BRUN’s Drishti Bommai capsule. A strategy case study from feed review to rollout.";
 
@@ -94,10 +95,7 @@ export default function BrunStudy() {
           </div>
         </section>
       </main>
-      <footer className="width">
-        <div>Independent concept · Unlaunched<br />My role — Research, strategy, film concept and Instagram rollout</div>
-        <Link href="/#investigations">All work ↗</Link>
-      </footer>
+      <CaseStudyContact />
     </div>
   );
 }
