@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { SiteHeader } from "@/components/SiteHeader";
+import { CaseStudyContact } from "@/components/CaseStudyContact";
 
 const root = "/images/thorntons/";
 
@@ -136,15 +137,7 @@ export function ThorntonsExperience() {
         </section>
       </article>
 
-      <footer className="end shell">
-        <span>Adhvaid MV · Thorntons</span>
-        <nav aria-label="Contact and portfolio links">
-          <Link href="/#investigations">All work</Link>
-          <Link href="/work/aldi">Next project: Aldi</Link>
-          <a href="/documents/adhvaid-resume.pdf" download="Adhvaid Resume.pdf">Download CV</a>
-          <a href="mailto:adhvaidmv@gmail.com">Email me</a>
-        </nav>
-      </footer>
+      <CaseStudyContact />
     </main>
   );
 }
