@@ -11,7 +11,7 @@
   --small: 13px;
   --serif: "Baskerville", "Times New Roman", serif;
   --space: clamp(84px, 9vw, 150px);
-  --measure: min(64ch, 690px);
+  --measure: min(calc(38 * var(--body)), 690px);
   --after-title: clamp(24px, 2.6vw, 36px);
   --break: clamp(60px, 7vw, 108px);
   --gap: 8%;
