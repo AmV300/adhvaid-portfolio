@@ -19,7 +19,7 @@
 .brun .space { padding-block: clamp(86px, 11vw, 174px) }
 .brun img { display: block; width: 100%; height: auto }
 .brun .rail, .brun footer, .brun nav { display: flex; justify-content: space-between; align-items: center; gap: 2vw }
-.brun .rail, .brun .label, .brun li::before {
+.brun .rail, .brun .label {
   font: 760 11px/1.5 BrunText, sans-serif;
   letter-spacing: .12em;
   text-transform: uppercase;
@@ -27,7 +27,7 @@
 .brun .rail { padding-block: 24px }
 .brun .rail a { text-decoration: none }
 .brun .label { display: block; color: var(--red); margin-bottom: 24px }
-.brun :is(h1,h2,h3,li::before) {
+.brun :is(h1,h2,h3), .brun li::before {
   font: 400 clamp(54px, 6.6vw, 102px)/.94 BrunDisplay, Impact, sans-serif;
   letter-spacing: -.015em;
   text-transform: uppercase;
@@ -65,14 +65,14 @@
 .brun .sequence { grid-template-columns: 54% 38%; gap: 8%; align-items: start; margin-top: 68px }
 .brun #feed { position: sticky; top: 18vh }
 .brun ol { list-style: none; padding: 0; counter-reset: stages }
-.brun li { position: relative; counter-increment: stages; padding-left: 58px }
+.brun li { counter-increment: stages; display: grid; grid-template-columns: 1.12em minmax(0,1fr); column-gap: .5em; align-items: baseline; font-size: clamp(30px, 3vw, 46px) }
 .brun li + li { margin-top: clamp(56px, 7vw, 115px) }
 .brun li::before {
   content: counter(stages, decimal-leading-zero);
-  position: absolute; left: 0; color: var(--red);
-  font-size: 40px;
+  grid-column: 1; text-align: right; color: var(--red); font-size: inherit;
 }
-.brun h3 { font-size: clamp(30px, 3vw, 46px); margin-bottom: 16px }
+.brun li h3 { grid-column: 2; font-size: inherit; margin-bottom: 14px }
+.brun li p { grid-column: 2; font-size: 1rem }
 .brun .experiment { background: #eadcca }
 .brun .experiment .width { max-width: 780px }
 .brun footer { font-size: 13px; padding-block: 40px }
