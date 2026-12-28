@@ -561,20 +561,8 @@ export default function AldiCaseStudy() {
           </p>
 
           <div className="mt-12 flex flex-col items-center justify-center gap-5 sm:flex-row sm:gap-9">
-            <a
-              href="/presentations/aldi-brand-strategy-deck.pdf"
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex min-h-11 items-center gap-3 border-b border-[#111111] py-2 text-sm font-medium"
-            >
-              Open strategy deck (PDF, new tab) <span aria-hidden="true">↗</span>
-            </a>
 
-            <a href="/presentations/aldi-brand-strategy-deck.pdf" download="Adhvaid-MV-Aldi-Strategy.pdf" className="inline-flex min-h-11 items-center gap-3 border-b border-[#111111]/35 py-2 text-sm text-[#6B6B6B]">
-              Download deck (PDF) <span aria-hidden="true">↓</span>
-            </a>
-
-            <Link
+<Link
               href="/work/move-softly"
               className="inline-flex min-h-11 items-center gap-3 border-b border-[#111111]/35 py-2 text-sm text-[#6B6B6B] transition-colors hover:text-[#111111]"
             >
