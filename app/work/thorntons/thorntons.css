@@ -44,34 +44,64 @@
   /* Cover and credits */
   & .hero { height: calc(100svh - var(--header-height)); min-height: 350px; background: var(--silk) }
   & .hero .hero-image { height: 100%; object-fit: cover }
-  /* Keep the text on a single axis. Only the photography expands beyond it. */
-  & :is(.hero-copy,.project,.setup,.finish),
-  & .chapter-top > div,
   & .identity-in-use > :is(h3,p) {
     max-width: var(--measure);
     margin-inline: auto;
+    text-align: center;
   }
   & :is(.setup,.identity,.finish,.challenge) :is(h2,h3) {
     line-height: 1.16;
     letter-spacing: -.025em;
     margin-bottom: var(--after-title);
   }
-  & .hero-copy { padding-block: var(--space) 40px }
-  & h1 {
-    font: italic var(--display)/1.04 var(--serif);
-    letter-spacing: -.035em;
-    max-width: 5.7em;
-    margin-bottom: var(--after-title);
+  & .hero-copy {
+    padding-block: var(--space) var(--break);
+    border-bottom: 1px solid var(--line);
+    display: grid;
+    grid-template-columns: 51% 1fr;
+    column-gap: 9%;
+    row-gap: 44px;
   }
-  & h1::first-line { font-style: normal }
-  & .hero-copy .lead { max-width: 54ch }
-  & .project { padding-bottom: 36px; border-bottom: 1px solid var(--line) }
+  & h1 {
+    grid-column: 1/-1;
+    font: 400 var(--display)/1.04 var(--serif);
+    letter-spacing: -.035em;
+    text-wrap: initial;
+  }
   & .project h2 { margin-bottom: 10px }
   & .project-note { margin-top: 16px; color: #70594d; font-size: var(--small) }
 
   & .setup { position: relative; padding-block: var(--break) var(--space) }
   & #opportunity { position: absolute; top: 0 }
-  & .competitor { margin-top: var(--break) }
+  & .competitor { margin-top: var(--space) }
+
+  /* Each illustration occupies one quadrant of the original watercolour sheet. */
+  & :is(.history,.competitor,.chapter-top,.finish) {
+    display: grid;
+    grid-template-columns: 55% 39%;
+    column-gap: 6%;
+    align-content: center;
+  }
+  & :is(.competitor,.finish) { grid-template-columns: 39% 55% }
+  & :is(.history,.competitor,.chapter-top,.finish)::after {
+    content: "";
+    grid-column: 2;
+    grid-row: 1 / 3;
+    align-self: center;
+    width: 100%;
+    aspect-ratio: 1;
+    background: url("/images/thorntons/watercolours.webp") 100% 0 / 200% 200% no-repeat;
+    mix-blend-mode: multiply;
+    pointer-events: none;
+  }
+  & :is(.competitor,.finish)::after { grid-column: 1; background-position: 0 100% }
+  & .finish::after { grid-row: 1 / 4; background-position: 0 0 }
+  & .chapter-top::after { grid-row: 1; background-position: 100% 100% }
+  & :is(.history,.competitor,.finish) > :is(h2,h3) { align-self: end }
+  & :is(.history,.competitor,.finish) { grid-template-rows: auto auto }
+  & .finish { grid-template-rows: 1fr auto 1fr }
+  & .chapter-top > div { align-self: center }
+  & .lockup { grid-column: 1/-1 }
   & .competitor h3 { font-style: italic }
   & .evidence {
     display: flex;
@@ -156,7 +186,17 @@
     & .hero { height: auto; min-height: 0; aspect-ratio: 4/3 }
     & .hero .hero-image { aspect-ratio: 4/3 }
     & :is(.gifting,.frames) { display: block }
-    & .hero-copy { padding-block: 52px 32px }
+    & .hero-copy { display: block; padding-block: 52px 36px }
+    & h1 { margin-bottom: 26px }
+    & .project { margin-top: 32px }
+    & :is(.history,.competitor,.chapter-top,.finish) { display: block }
+    & :is(.history,.competitor,.chapter-top,.finish)::after {
+      display: block;
+      width: min(70%, 270px);
+      margin: 32px auto 0;
+    }
+    & .chapter-top::after { display: none }
+    & .identity-in-use > :is(h3,p) { text-align: left }
     & .chapter h2 { margin-bottom: 20px }
     & .chapter h2::before { margin-bottom: 12px }
     & .lockup { margin: var(--break) auto 0; max-width: 330px }

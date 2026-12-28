@@ -22,31 +22,32 @@ export function ThorntonsExperience() {
           />
         </div>
         <div className="hero-copy shell">
-          <h1>Heritage reimagined.</h1>
+          <h1>Heritage <em>reimagined.</em></h1>
           <p className="lead">Rebranding Thorntons, a British chocolate brand founded in 1911, to make buying its chocolate feel special again.</p>
+          <section className="project" id="overview" aria-label="Project overview">
+            <div className="project-role">
+              <h2>My role</h2>
+              <p>Brand research, positioning, visual identity and customer experience.</p>
+            </div>
+            <p className="project-note">Independent concept project, not affiliated with Thorntons.</p>
+          </section>
         </div>
       </header>
 
       <article>
-        <section className="project shell" id="overview" aria-label="Project overview">
-          <div className="project-role">
-            <h2>My role</h2>
-            <p>Brand research, positioning, visual identity and customer experience.</p>
-          </div>
-          <p className="project-note">Independent concept project, not affiliated with Thorntons.</p>
-        </section>
-
         <section className="setup shell" id="problem" aria-labelledby="setup">
           <span id="opportunity" />
-          <h2 id="setup">A brand that lost what made it special.</h2>
-          <div className="story-copy">
-            <p>Thorntons began as a sweet shop in Sheffield, England, in 1911. It became known for its chocolates, personalised gifts and dedicated shops, where choosing a box of chocolates could be part of the experience.</p>
-            <p>By 2006, nearly 80% of its chocolate production was sold through its own shops and franchises. To reduce its reliance on the high street, Thorntons expanded its distribution through supermarkets and online. As shopping habits changed and its shops struggled, the company began closing them. In 2021, it announced the closure of all 61 remaining company-owned shops.</p>
-            <p>Thorntons was easier to find, but in my view, what made it feel special became harder to see.</p>
-            <div className="evidence" aria-label="Sources for Thorntons history and retail changes">
-              <a href="https://www.thorntons.com/uk/en/our-story" target="_blank" rel="noopener noreferrer">Brand history</a>
-              <a href="https://find-and-update.company-information.service.gov.uk/company/00174706/filing-history/MzA0NjIyNzczNGFkaXF6a2N4/document#page=4" target="_blank" rel="noopener noreferrer">2011 annual report</a>
-              <a href="https://www.theguardian.com/business/2021/mar/15/thorntons-to-close-all-its-uk-high-street-stores-putting-600-jobs-at-risk" target="_blank" rel="noopener noreferrer">2021 shop closures</a>
+          <div className="history">
+            <h2 id="setup">A brand that lost what made it special.</h2>
+            <div className="story-copy">
+              <p>Thorntons began as a sweet shop in Sheffield, England, in 1911. It became known for its chocolates, personalised gifts and dedicated shops, where choosing a box of chocolates could be part of the experience.</p>
+              <p>By 2006, nearly 80% of its chocolate production was sold through its own shops and franchises. To reduce its reliance on the high street, Thorntons expanded its distribution through supermarkets and online. As shopping habits changed and its shops struggled, the company began closing them. In 2021, it announced the closure of all 61 remaining company-owned shops.</p>
+              <p>Thorntons was easier to find, but in my view, what made it feel special became harder to see.</p>
+              <div className="evidence" aria-label="Sources for Thorntons history and retail changes">
+                <a href="https://www.thorntons.com/uk/en/our-story" target="_blank" rel="noopener noreferrer">Brand history</a>
+                <a href="https://find-and-update.company-information.service.gov.uk/company/00174706/filing-history/MzA0NjIyNzczNGFkaXF6a2N4/document#page=4" target="_blank" rel="noopener noreferrer">2011 annual report</a>
+                <a href="https://www.theguardian.com/business/2021/mar/15/thorntons-to-close-all-its-uk-high-street-stores-putting-600-jobs-at-risk" target="_blank" rel="noopener noreferrer">2021 shop closures</a>
+              </div>
             </div>
           </div>
           <div className="competitor">
