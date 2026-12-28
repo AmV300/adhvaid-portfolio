@@ -92,7 +92,7 @@ export function ThorntonsExperience() {
               <p>The same visual identity carries through the packaging and imagery, making the chocolate feel considered as a gift or a personal indulgence.</p>
               <div className="gallery packaging-gallery">
                 <figure><Image src={root + "packaging-origins.webp"} alt="Thorntons Origins chocolate bar packaging concept" width={1674} height={940} sizes="(max-width: 760px) 94vw, 560px" /><figcaption>Origins</figcaption></figure>
-                <figure><Image src={root + "packaging-indulgence.webp"} alt="A woman savours a piece of Thorntons chocolate" width={1673} height={940} sizes="(max-width: 760px) 94vw, 560px" /><figcaption>Indulgence</figcaption></figure>
+                <figure><Image src={root + "packaging-indulgence-ritual.webp"} alt="Hands gently breaking a piece of dark chocolate over cream linen" width={1536} height={1024} sizes="(max-width: 760px) 94vw, 560px" style={{ aspectRatio: "1674 / 940", objectFit: "cover" }} /><figcaption>Indulgence</figcaption></figure>
               </div>
             </div>
           </div>
