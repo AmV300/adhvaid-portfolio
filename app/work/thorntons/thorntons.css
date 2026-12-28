@@ -7,7 +7,7 @@
   --line: #d9c7b4;
   --display: clamp(56px, 7.7vw, 112px);
   --heading: clamp(35px, 3.65vw, 56px);
-  --body: clamp(17px, 1.32vw, 19px);
+  --body: clamp(16px, 1.25vw, 18px);
   --small: 13px;
   --serif: "Baskerville", "Times New Roman", serif;
   --space: clamp(84px, 9vw, 150px);

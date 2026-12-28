@@ -83,9 +83,9 @@ export function ThorntonsExperience() {
               </figure>
             </div>
             <div className="gallery emblem-gallery">
-              <figure><Image src={root + "cocoa-embossed.png"} alt="Cocoa emblem embossed on ivory paper" width={1254} height={1254} sizes="(max-width: 760px) 30vw, 370px" /><figcaption>Embossed</figcaption></figure>
-              <figure><Image src={root + "cocoa-engraved.png"} alt="Cocoa emblem engraved on a dark surface" width={1254} height={1254} sizes="(max-width: 760px) 30vw, 370px" /><figcaption>Engraved</figcaption></figure>
-              <figure><Image src={root + "cocoa-stamped.png"} alt="Cocoa emblem stamped on warm paper" width={1254} height={1254} sizes="(max-width: 760px) 30vw, 370px" /><figcaption>Stamped</figcaption></figure>
+              <figure><Image src={root + "cocoa-embossed-box.webp"} alt="Cocoa emblem embossed on an ivory chocolate gift box" width={688} height={688} sizes="(max-width: 760px) 30vw, 370px" /><figcaption>Embossed</figcaption></figure>
+              <figure><Image src={root + "cocoa-engraved-tray.webp"} alt="Cocoa emblem engraved in a walnut chocolate presentation tray" width={688} height={688} sizes="(max-width: 760px) 30vw, 370px" /><figcaption>Engraved</figcaption></figure>
+              <figure><Image src={root + "cocoa-stamped-tag.webp"} alt="Cocoa emblem stamped in burgundy on a paper gift tag" width={688} height={688} sizes="(max-width: 760px) 30vw, 370px" /><figcaption>Stamped</figcaption></figure>
             </div>
             <div className="identity-in-use">
               <h3>Beyond the logo.</h3>
