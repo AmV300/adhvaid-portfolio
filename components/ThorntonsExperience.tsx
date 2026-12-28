@@ -74,7 +74,7 @@ export function ThorntonsExperience() {
             <div className="chapter-top">
               <div>
                 <h2 id="identity-title">A more personal identity.</h2>
-                <p className="lead">I redesigned the wordmark with a refined, handwritten style to give it the character of a chocolatier’s signature. The cocoa emblem brings the focus back to the ingredient and the craft behind the chocolate, while the heritage line connects the new look to the brand’s history.</p>
+                <p className="lead">I redesigned the wordmark with a refined, handwritten style to give it the character of a chocolatier’s signature. The cocoa emblem brings attention back to the ingredient itself. The words “Chocolate Atelier” suggest a chocolatier’s workshop rather than an everyday confectionery brand, while “Est. 1911” keeps the brand’s history visible.</p>
               </div>
               <figure className="lockup">
                 <Image src={root + "wordmark-emblem-combined.png"} alt="Redesigned Thorntons wordmark and cocoa emblem" width={644} height={188} sizes="(max-width: 760px) 75vw, 340px" unoptimized />
