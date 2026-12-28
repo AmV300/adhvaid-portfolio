@@ -44,7 +44,7 @@
   border-bottom: 1px solid var(--rule);
 }
 .brun .cover > div { position: relative; z-index: 1 }
-.brun h1 { font-size: min(11.6vw, 161px); line-height: .9 }
+.brun h1 { font-size: min(10.7vw, 148px); line-height: .9 }
 .brun em {
   display: table;
   background: var(--red);
@@ -55,13 +55,8 @@
   transform: rotate(-4deg);
 }
 .brun .cover p { margin-top: 36px; font-size: clamp(18px, 1.7vw, 26px) }
-.brun .cover figure { transform: rotate(2deg); position: relative }
-.brun .cover figure::before {
-  content: ""; position: absolute; inset: 4% -2% 10% 4%;
-  transform: rotate(-6deg); background: var(--ink); z-index: -1;
-}
 .brun .cover img { aspect-ratio: 1.45; object-fit: cover; object-position: 50% 39% }
-.brun .cover figcaption { text-align: right; margin-top: 28px }
+.brun .cover figcaption { text-align: right; margin-top: 12px }
 .brun .split { grid-template-columns: 41% 51%; gap: 8% }
 .brun .cinema { background: #1a1513; color: var(--paper) }
 .brun .cinema .label { color: #ff947d }
@@ -75,7 +70,7 @@
 .brun li::before {
   content: counter(stages, decimal-leading-zero);
   position: absolute; left: 0; color: var(--red);
-  font-size: 40px; transform: rotate(-8deg);
+  font-size: 40px;
 }
 .brun h3 { font-size: clamp(30px, 3vw, 46px); margin-bottom: 16px }
 .brun .experiment { background: #eadcca }

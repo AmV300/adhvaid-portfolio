@@ -37,7 +37,7 @@ export default function BrunStudy() {
           </div>
           <figure>
             <Image src={brunHero} alt="A group of people in a Tamil street, framed by garlands, a temple tower and slashes of red" sizes="(max-width: 760px) 90vw, 58vw" preload />
-            <figcaption>Hero film concept · AI-generated frame</figcaption>
+            <figcaption>Hero film concept</figcaption>
           </figure>
         </header>
 
@@ -73,7 +73,7 @@ export default function BrunStudy() {
           <div className="sequence">
             <figure id="feed">
               <Image src={socialFeed} alt="Proposed feed pairing garlands, temple details and portraits with the printed tee" sizes="(max-width: 760px) 90vw, 51vw" />
-              <figcaption>Proposed feed · AI-generated mockups</figcaption>
+              <figcaption>Proposed feed</figcaption>
             </figure>
             <ol>
               <li><h3>Start with the street</h3><p>Garlands, a temple bell, a painted face. I’d repeat the red across these posts so they feel connected even when someone sees them days apart.</p></li>
