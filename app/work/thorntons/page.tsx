@@ -5,7 +5,7 @@ import "./thorntons.css";
 export const metadata: Metadata = {
   title: "Thorntons — Heritage Reimagined",
   description:
-    "An independent Thorntons concept exploring heritage through identity, gifting and chocolate-making experiences.",
+    "An independent rebranding project exploring how Thorntons could reclaim its premium identity through design, personalisation and chocolate-making experiences.",
   alternates: { canonical: "/work/thorntons" },
   openGraph: { url: "/work/thorntons", images: [{ url: "/work/thorntons/opengraph-image", width: 1200, height: 630, alt: "Thorntons brand repositioning concept by Adhvaid MV" }] },
   twitter: { card: "summary_large_image", images: ["/work/thorntons/opengraph-image"] },
