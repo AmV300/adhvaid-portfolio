@@ -146,7 +146,7 @@
     align-items: center;
     margin-top: calc(var(--space) * .65);
   }
-  & .gifting > img { height: 100%; object-fit: cover; object-position: 60% center }
+  & .gifting > img { height: auto; mix-blend-mode: multiply; max-width: 540px; margin-inline: auto }
   & .worked { padding-block: 24px }
   & .worked h3 { margin-bottom: 32px; font-style: italic }
   & .worked dl > div + div { margin-top: 22px }

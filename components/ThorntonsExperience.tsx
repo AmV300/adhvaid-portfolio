@@ -104,7 +104,7 @@ export function ThorntonsExperience() {
             <p className="lead">Buying a gift in a specialist chocolate shop gives you the chance to ask for advice and choose something personal. I wanted to bring some of that experience online.</p>
             <p className="lead">The proposed online guide would recommend chocolates based on who the gift is for and the occasion, with the option to personalise the box and message.</p>
             <div className="gifting">
-              <Image src={root + "gift-box-open.png"} alt="Open Thorntons gift box of assorted chocolates" width={1672} height={941} sizes="(max-width: 760px) 94vw, 600px" />
+              <Image src={root + "gift-concierge.webp"} alt="A shopper holding flowers behind his back chooses the last chocolate for a gift box with a chocolatier" width={1254} height={1254} sizes="(max-width: 760px) 94vw, 600px" />
               <div className="worked">
                 <h3>A thank-you for someone who loves dark chocolate.</h3>
                 <dl>
